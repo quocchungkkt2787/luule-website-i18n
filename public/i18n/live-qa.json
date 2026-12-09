@@ -1,7 +1,7 @@
 {
   "version": 1,
   "type": "anonymous-live-translation-check",
-  "tested_at": "2026-12-09T02:12:52.621948+00:00",
+  "tested_at": "2026-12-09T17:01:53.756176+00:00",
   "public_routes_total": 940,
   "public_routes_verified": 939,
   "public_routes_pending": 1,
@@ -17552,7 +17552,7 @@
     "/": {
       "fingerprint": "897b13d5d5dc4953",
       "status": "pass",
-      "checked_at": "2026-12-09T02:12:40.202983+00:00",
+      "checked_at": "2026-12-09T17:01:42.231913+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17590,7 +17590,7 @@
     "/pages/customer": {
       "fingerprint": "43d65c22dd4494d8",
       "status": "pass",
-      "checked_at": "2026-12-09T02:12:52.589343+00:00",
+      "checked_at": "2026-12-09T17:01:53.727244+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17856,7 +17856,7 @@
     "/search": {
       "fingerprint": "dbd4690ebc58f93e",
       "status": "fail",
-      "checked_at": "2026-12-09T02:12:47.231053+00:00",
+      "checked_at": "2026-12-09T17:01:48.680686+00:00",
       "languages": {
         "en": {
           "ok": false,
