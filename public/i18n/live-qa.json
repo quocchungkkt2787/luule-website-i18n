@@ -1,20 +1,13 @@
 {
   "version": 1,
   "type": "anonymous-live-translation-check",
-  "tested_at": "2026-12-11T19:53:10.315411+00:00",
+  "tested_at": "2026-12-12T01:59:56.489806+00:00",
   "public_routes_total": 945,
-  "public_routes_verified": 939,
-  "public_routes_pending": 6,
-  "public_routes_failed": 6,
-  "failed_examples": [
-    "/blogs/chuyen-nha",
-    "/blogs/chuyen-van-phong-hn-mien-nam",
-    "/blogs/chuyen-van-phong-sg-mien-bac",
-    "/blogs/gui-hang-tphcm-kcn-thai-nguyen",
-    "/blogs/tin-tuc",
-    "/search"
-  ],
-  "full_live_coverage_verified": false,
+  "public_routes_verified": 945,
+  "public_routes_pending": 0,
+  "public_routes_failed": 0,
+  "failed_examples": [],
+  "full_live_coverage_verified": true,
   "note": "Anonymous public pages only; excludes private data, image lettering and external apps.",
   "routes": {
     "/blogs/bang-gia-cuoc-chuyen-nha-tron-goi": {
@@ -2204,76 +2197,58 @@
     },
     "/blogs/chuyen-nha": {
       "fingerprint": "b1248240b3da020e",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:52:47.659289+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:29.567557+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Đây là danh mục các bài viết dịch vụ về chuyển nhà trọn gói."
-          ],
-          "title": "Dịch vụ chuyển nhà trọn gói"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "Package transfer service"
         },
         "zh": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Đây là danh mục các bài viết dịch vụ về chuyển nhà trọn gói."
-          ],
-          "title": "Dịch vụ chuyển nhà trọn gói"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "软件包传输服务"
         }
       }
     },
     "/blogs/chuyen-van-phong-hn-mien-nam": {
       "fingerprint": "ea4db8b666478b8a",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:52:53.300020+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:36.273755+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Chuyển văn phòng trọn gói từ Hà Nội → Các tỉnh Miền Nam",
-            "Danh mục các bài viết dịch vụ chuyển văn phòng trọn gói từ Hà Nội đi vào các tỉnh miền Nam bao gồm: Sài Gòn (T"
-          ],
-          "title": "Chuyển văn phòng trọn gói từ Hà Nội → Các tỉnh Miền Nam"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "Move full office package from Hanoi (10) Southern provinces"
         },
         "zh": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Chuyển văn phòng trọn gói từ Hà Nội → Các tỉnh Miền Nam",
-            "Danh mục các bài viết dịch vụ chuyển văn phòng trọn gói từ Hà Nội đi vào các tỉnh miền Nam bao gồm: Sài Gòn (T"
-          ],
-          "title": "Chuyển văn phòng trọn gói từ Hà Nội → Các tỉnh Miền Nam"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "从河内(10个)全部搬走"
         }
       }
     },
     "/blogs/chuyen-van-phong-sg-mien-bac": {
       "fingerprint": "0451c64cea45b869",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:52:58.996182+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:42.837243+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) → Miền Bắc",
-            "Danh mục các bài viết dịch vụ chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) ra các tỉnh miền Bắc bao gồm:",
-            "Hà Nội, Bắc Ninh, Hà Nam, Nam Định, Hải Dương, Hưng Yên, Hải Phòng, Quảng Ninh, Ninh Bình, Thái Bình, Vĩnh Phú"
-          ],
-          "title": "Chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) → Miền Bắc"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "Move full office package from Saigon (TpHCM) > North"
         },
         "zh": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) → Miền Bắc",
-            "Danh mục các bài viết dịch vụ chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) ra các tỉnh miền Bắc bao gồm:",
-            "Hà Nội, Bắc Ninh, Hà Nam, Nam Định, Hải Dương, Hưng Yên, Hải Phòng, Quảng Ninh, Ninh Bình, Thái Bình, Vĩnh Phú"
-          ],
-          "title": "Chuyển văn phòng trọn gói từ Sài Gòn (TpHCM) → Miền Bắc"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "从西贡(TpHCM)移动完整的办公套件 > 北边"
         }
       }
     },
@@ -15028,26 +15003,20 @@
     },
     "/blogs/gui-hang-tphcm-kcn-thai-nguyen": {
       "fingerprint": "b4577f719591a1c3",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:53:04.596213+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:49.614484+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Danh mục các bài viết dịch vụ vận chuyển hàng hóa từ Sài Gòn (TpHCM) đi các khu công nghiệp trên địa bàn tỉnh ",
-            "Vận chuyển hàng Sài Gòn → Các KCN tại Thái Nguyên"
-          ],
-          "title": "Vận chuyển hàng Sài Gòn → Khu công nghiệp tại Thái Nguyên"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "Saigon Transportation Industrial Zone in the Thai Republic"
         },
         "zh": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Danh mục các bài viết dịch vụ vận chuyển hàng hóa từ Sài Gòn (TpHCM) đi các khu công nghiệp trên địa bàn tỉnh ",
-            "Vận chuyển hàng Sài Gòn → Các KCN tại Thái Nguyên"
-          ],
-          "title": "Vận chuyển hàng Sài Gòn → Khu công nghiệp tại Thái Nguyên"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "泰国共和国西贡运输工业区"
         }
       }
     },
@@ -16079,24 +16048,20 @@
     },
     "/blogs/tin-tuc": {
       "fingerprint": "a3a43db704a6280f",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:53:10.289941+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:56.452366+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Đây là danh mục trang Blog viết về những tin tức liên quan trong lĩnh vực vận tải nói chung và lĩnh vực vận ch"
-          ],
-          "title": "Tin tức liên quan"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "Related News"
         },
         "zh": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Đây là danh mục trang Blog viết về những tin tức liên quan trong lĩnh vực vận tải nói chung và lĩnh vực vận ch"
-          ],
-          "title": "Tin tức liên quan"
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
+          "title": "相关新闻"
         }
       }
     },
@@ -17680,7 +17645,7 @@
     "/": {
       "fingerprint": "897b13d5d5dc4953",
       "status": "pass",
-      "checked_at": "2026-12-11T19:52:30.131532+00:00",
+      "checked_at": "2026-12-12T01:59:08.926273+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17718,7 +17683,7 @@
     "/pages/customer": {
       "fingerprint": "43d65c22dd4494d8",
       "status": "pass",
-      "checked_at": "2026-12-11T19:52:42.110608+00:00",
+      "checked_at": "2026-12-12T01:59:23.141068+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17983,19 +17948,13 @@
     },
     "/search": {
       "fingerprint": "dbd4690ebc58f93e",
-      "status": "fail",
-      "checked_at": "2026-12-11T19:52:36.809499+00:00",
+      "status": "pass",
+      "checked_at": "2026-12-12T01:59:16.795339+00:00",
       "languages": {
         "en": {
-          "ok": false,
-          "reason": "Visible Vietnamese public text",
-          "examples": [
-            "Bạn có biết rằng vận chuyển đường sắt là một trong những hình thức vận chuyển hiệu quả và tiết kiệm nhất hiện ",
-            "Chính vì lẽ đó, Công ty Lưu Lê đã triển khai và cung cấp",
-            "Chính vì lẽ đó, Công ty Lưu Lê đã triển khai và cung cấp dịch vụ vận tải đường sắt Bắc Nam nhằm phục vụ nhu cầ",
-            "có nhiều ưu điểm vượt trội như: giá cước ổn định, ít bị ảnh hưởng bởi thời tiết, đảm bảo hàng hóa an toàn...",
-            "là một trong những hình thức vận chuyển hiệu quả và tiết kiệm nhất hiện nay? So với các hình thức vận chuyển k"
-          ],
+          "ok": true,
+          "reason": "pass",
+          "examples": [],
           "title": "Kết quả tìm kiếm \"vận tải đường sắt\" - Vận Tải Lưu Lê"
         },
         "zh": {
