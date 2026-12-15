@@ -1,0 +1,2280 @@
+{
+  "complete": true,
+  "missing_count": 0,
+  "preview_sources": [
+    "Bạn đang có một vài kiện hàng, một pallet máy móc hay cả lô hàng vài tấn cần vận chuyển từ TP.HCM đi Hà Tĩnh nhưng chưa biết nên đi xe tải hay đường sắt, giá cước tính theo kg hay m³ và đơn vị nào có thể nhận hàng tại kho rồi giao tận địa chỉ người nhận?",
+    "Bạn đang có một vài kiện hàng, một pallet máy móc hay cả lô hàng vài tấn cầnvận chuyển từ TP.HCM đi Hà Tĩnhnhưng chưa biết nên đi xe tải hay đường sắt, giá cước tính theo kg hay m³ và đơn vị nào có thể nhận hàng tại kho rồi giao tận địa chỉ người nhận?",
+    "Vận Tải Lưu Lê cung cấp dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnh theo hình thức linh hoạt, phù hợp từ hàng lẻ, hàng thương mại đến máy móc, thiết bị, nguyên vật liệu, hàng pallet và những lô hàng số lượng lớn dành cho doanh nghiệp.",
+    "Vận Tải Lưu Lê cung cấp dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnhtheo hình thức linh hoạt, phù hợp từ hàng lẻ, hàng thương mại đến máy móc, thiết bị, nguyên vật liệu, hàng pallet và những lô hàng số lượng lớn dành cho doanh nghiệp.",
+    "Vận Tải Lưu Lê nhận vận chuyển hàng từ TP.HCM đi Hà Tĩnh: hàng lẻ, hàng nặng, máy móc, pallet, vật tư. Nhận tận nơi, giao tận nơi. Hotline 0909 81 6625.",
+    "Điểm khác biệt của Lưu Lê là không chỉ tính một chặng vận chuyển từ Nam ra Bắc Trung Bộ. Tùy đơn hàng, chúng tôi có thể tổ chức toàn bộ hành trình:"
+  ],
+  "route": "/blogs/van-chuyen-tphcm-mien-trung/gui-hang-sai-gon-ha-tinh",
+  "texts": {
+    ", Lưu Lê có thể kiểm tra phương án nhanh hơn và hạn chế việc phải hỏi lại nhiều lần.": {
+      "en": "Liu Li can check the solution faster and limit the need to ask again and again.",
+      "zh": "刘力可以更快地检查解决方案,限制反复询问的需要."
+    },
+    ", Lưu Lê thường xem xét đồng thời:": {
+      "en": ", Liu Levi often considers at the same time:",
+      "zh": ",刘列维经常同时考虑:"
+    },
+    ", Vận Tải Lưu Lê sẽ dựa trên dữ liệu thực tế để tư vấn phương án phù hợp.": {
+      "en": "Liu Li will be based on real data to advise the right plan.",
+      "zh": "刘力会以真实数据为基础,提出正确的计划建议."
+    },
+    ", bên cạnh hàng lẻ thông thường.": {
+      "en": "besides the usual singles.",
+      "zh": "除了通常的单曲。"
+    },
+    ", không thể chỉ nhìn số kg.": {
+      "en": "Can't just look at the weight.",
+      "zh": "不能只是看重量。"
+    },
+    ", mà là mức tổng chi phí cuối cùng hợp lý và được xác định rõ trước khi hàng đi.": {
+      "en": ", which is the final total cost that makes sense and is specified before the cargo leaves.",
+      "zh": ",这是最终的总成本,这是有道理的,并在货物离开之前具体说明。"
+    },
+    ", nên nhu cầu vận chuyển máy móc, vật tư, phụ tùng và hàng phục vụ doanh nghiệp là nhóm đáng chú ý.": {
+      "en": "So the demand for machine transport, supplies, spare parts and business services are notable groups.",
+      "zh": "因此,对机器运输、用品、备件和商业服务的需求是值得注意的。"
+    },
+    ". Đây mới là thời gian của chặng tuyến chính, chưa bao gồm thời gian lấy hàng, tập kết, dỡ hàng và xe giao tiếp xuống Hà Tĩnh.": {
+      "en": "Yeah. This is the time of the main line, not including the time to pick up the supplies, rally, unload and communicate cars down to Han Jing.",
+      "zh": "对 此时正线正线时间,不包括取出物资,集结,卸下并联络下至汉中等地的汽车的时间."
+    },
+    "1 m × 1 m × 1 m.": {
+      "en": "1 millimetre per m.",
+      "zh": "每米1毫米口径."
+    },
+    "1 m³ = 350 kg.": {
+      "en": "1 m3 = 350 kg.",
+      "zh": "1米3=350公斤 (简体中文)."
+    },
+    "1,2 m × 1 m × 1 m.": {
+      "en": "1.2 millimetres per m.",
+      "zh": "每米1.2毫米口径."
+    },
+    "1,2 × 350 =": {
+      "en": "1,22050 =",
+      "zh": "1,22050 = (单位:千美元)"
+    },
+    "1. Hình ảnh thực tế": {
+      "en": "1. Practical Image",
+      "zh": "1. 实际形象"
+    },
+    "1. Tên hàng:": {
+      "en": "1. Row name:",
+      "zh": "1. 行名:"
+    },
+    "10 kiện, mỗi kiện:": {
+      "en": "10 lawsuits, each lawsuit:",
+      "zh": "10起诉讼 每起诉讼:"
+    },
+    "10 m³.": {
+      "en": "10 m3.",
+      "zh": "10平方公尺(10 m3."
+    },
+    "100 × 80 × 90 cm.": {
+      "en": "100 Octave 80  ×90 cm.",
+      "zh": "100 Octave 80×90 cm (英语)."
+    },
+    "120 × 100 × 130 cm.": {
+      "en": "120 Octave 100 Octave 130 cm.",
+      "zh": "120 Octave 100 Octave 130 cm. 百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分百分."
+    },
+    "15 Tháng 12 2026": {
+      "en": "15 December 2026",
+      "zh": "2026年12月15日 (中文(简体) )."
+    },
+    "150 × 100 × 110 cm.": {
+      "en": "150 Octave 100  ×10 cm.",
+      "zh": "150 Octave 100 ×10厘米."
+    },
+    "1–2 pallet;": {
+      "en": "1–2 pallet;",
+      "zh": "1 - 2个托盘;"
+    },
+    "2. Số lượng:": {
+      "en": "2. Number:",
+      "zh": "2. 数量:"
+    },
+    "2. Trọng lượng": {
+      "en": "2. Load",
+      "zh": "2. 装入"
+    },
+    "3. Kích thước": {
+      "en": "Three. Size",
+      "zh": "三个 大小"
+    },
+    "3. Trọng lượng:": {
+      "en": "Three. Load:",
+      "zh": "三个 装入 :"
+    },
+    "4. Cách nâng hạ": {
+      "en": "Four. How to Raise",
+      "zh": "四个 怎样升起"
+    },
+    "4. Kích thước:": {
+      "en": "Four. Size:",
+      "zh": "四个 大小 :"
+    },
+    "420 kg": {
+      "en": "420 kg",
+      "zh": "420 公斤(每公斤)"
+    },
+    "4–5 ngày": {
+      "en": "4–5 Days",
+      "zh": "4至5天时间"
+    },
+    "5 cách giúp doanh nghiệp giảm chi phí vận chuyển TP.HCM – Hà Tĩnh": {
+      "en": "Five ways to help the business reduce the cost of TP.HCM transport – Han Jing",
+      "zh": "帮助企业降低TP.HCM运输成本的五种方式-韩晶."
+    },
+    "5. Điều kiện tại hai kho": {
+      "en": "Five. Conditions at Two Archives",
+      "zh": "五个 两个档案馆的条件"
+    },
+    "5. Địa chỉ lấy:": {
+      "en": "Five. Chile",
+      "zh": "五个 邮件地址"
+    },
+    "6. Địa chỉ giao:": {
+      "en": "Six. Organisation",
+      "zh": "六门. 组织"
+    },
+    "7. Nhu cầu nâng hạ:": {
+      "en": "Seven. Lower demand:",
+      "zh": "七个。 需求减少:"
+    },
+    "BLOG": {
+      "en": "Blog",
+      "zh": "博客"
+    },
+    "Bao bì.": {
+      "en": "Cover.",
+      "zh": "掩护"
+    },
+    "Breadcrumb": {
+      "en": "Breadcrubb",
+      "zh": "布莱克鲁布"
+    },
+    "BÁO CHÍ": {
+      "en": "Press",
+      "zh": "媒体报道"
+    },
+    "Bàn, ghế, tủ, kệ, thiết bị cửa hàng và các mặt hàng kích thước lớn thường có trọng lượng không quá cao nhưng chiếm nhiều diện tích.": {
+      "en": "Tables, chairs, cabinets, shelves, store equipment, and large-sized goods often have not too high weight but take many areas.",
+      "zh": "桌子、椅子、柜子、货架、储存设备以及大宗货物往往重量不高,但占地很多。"
+    },
+    "Báo 1.000 kg nhưng không có số m³ sẽ rất khó có báo giá sát.": {
+      "en": "The paper's 1,000 kilograms but without the number m3 will be very unlikely to have a murder notice.",
+      "zh": "报纸的1000公斤,但是没有m3的号码 很可能不会有谋杀通知。"
+    },
+    "Báo giá dựa trên lô hàng thực tế": {
+      "en": "The price is based on the actual shipment.",
+      "zh": "价格以实际发货为准."
+    },
+    "Báo giá rõ ràng": {
+      "en": "The price is obvious.",
+      "zh": "代价是显而易见的。"
+    },
+    "Bước 1: Khách gửi thông tin hàng": {
+      "en": "Step 1: Clients for Row Information",
+      "zh": "步骤1: 行信息客户端"
+    },
+    "Bước 2: Lưu Lê phân tích phương án": {
+      "en": "Step 2: Liu Analysis",
+      "zh": "第2步:刘分析"
+    },
+    "Bước 3: Báo giá": {
+      "en": "Step 3: The Yearly Telegraph",
+      "zh": "步骤3:年度电报"
+    },
+    "Bước 4: Điều xe lấy hàng": {
+      "en": "Step 4: Move your car.",
+      "zh": "第4步: 移动你的车。"
+    },
+    "Bước 5: Kiểm tra và tập kết": {
+      "en": "Step 5: Check and Collect",
+      "zh": "第5步:检查和收集"
+    },
+    "Bước 6: Vận chuyển tuyến dài": {
+      "en": "Step 6: Long Line Transport",
+      "zh": "第6步:长线运输"
+    },
+    "Bước 7: Bố trí xe giao Hà Tĩnh": {
+      "en": "Step 7: Dealing car layout",
+      "zh": "第7步:处理汽车布局"
+    },
+    "Bước 8: Bàn giao": {
+      "en": "Step 8: Table",
+      "zh": "步骤8:表"
+    },
+    "Bạn cần tìm gì?": {
+      "en": "What are you looking for?",
+      "zh": "你们在找什么?"
+    },
+    "Bạn không cần viết một yêu cầu dài.": {
+      "en": "You don't need to write a long request.",
+      "zh": "你不需要写长篇请求"
+    },
+    "Bạn đang có một vài kiện hàng, một pallet máy móc hay cả lô hàng vài tấn cần": {
+      "en": "You've got some shipments, a machine pallet, or a whole bunch of tons of stuff.",
+      "zh": "你有一些货物,一个机器托盘, 或者一堆东西。"
+    },
+    "Bạn đang có một vài kiện hàng, một pallet máy móc hay cả lô hàng vài tấn cần vận chuyển từ TP.HCM đi Hà Tĩnh nhưng chưa biết nên đi xe tải hay đường sắt, giá cước tính theo kg hay m³ và đơn vị nào có thể nhận hàng tại kho rồi giao tận địa chỉ người nhận?": {
+      "en": "You've got a few shipments, a machine pallet or a whole bunch of tons to load from TP.HCM to Hanong but you don't know whether to take a truck or a railroad, a scaled by weight or m3 and what unit can pick up supplies at the depot and deliver the receiver's address?",
+      "zh": "你们有几批货物,机器托盘或一整吨从TP.HCM装入花荣,但你们不知道是取卡车还是铁路,按重量或m3的缩放,哪个单位能到仓库取出补给品,送出接收者的地址?"
+    },
+    "Bạn đang có một vài kiện hàng, một pallet máy móc hay cả lô hàng vài tấn cầnvận chuyển từ TP.HCM đi Hà Tĩnhnhưng chưa biết nên đi xe tải hay đường sắt, giá cước tính theo kg hay m³ và đơn vị nào có thể nhận hàng tại kho rồi giao tận địa chỉ người nhận?": {
+      "en": "You've got a few packages, a machine pallet or a whole bunch of tons to move from TP.HCM to Hanong but you don't know whether to take the truck or the railroad, the rate by weight or m3 and what unit can pick up the supplies at the depot and deliver the receiver's address?",
+      "zh": "你有几件包裹,一个机器托盘或者一整吨从TP.HCM转移到汉口,但你不知道是取卡车还是取铁路,按重量计算还是按m3计算,哪个单位可以在仓库取来补给,送去接收者的地址?"
+    },
+    "BẢNG GIÁ": {
+      "en": "Shipping Rates",
+      "zh": "运费价格表"
+    },
+    "BẢNG GIÁ CHUYỂN NHÀ TRỌN GÓI": {
+      "en": "Full-Service Moving Rates",
+      "zh": "一站式搬家价格表"
+    },
+    "BẢNG GIÁ VẬN CHUYỂN BẮC NAM": {
+      "en": "North–South Freight Rates",
+      "zh": "南北货物运输价格表"
+    },
+    "BẢNG GIÁ VẬN CHUYỂN HÀ NỘI SÀI GÒN": {
+      "en": "Hanoi–Saigon Freight Rates",
+      "zh": "河内至西贡货运价格表"
+    },
+    "BẢNG GIÁ VẬN CHUYỂN SÀI GÒN HÀ NỘI": {
+      "en": "Saigon–Hanoi Freight Rates",
+      "zh": "西贡至河内货运价格表"
+    },
+    "BẢNG GIÁ XE TẢI CHỞ HÀNG": {
+      "en": "Truck Freight Rates",
+      "zh": "货车运输价格表"
+    },
+    "Bắt đầu tư vấn": {
+      "en": "Start consulting",
+      "zh": "开始咨询"
+    },
+    "Bốc xếp": {
+      "en": "Loading & Unloading",
+      "zh": "装卸"
+    },
+    "C94 KNO Thới An, Đường Lê Thị Riêng, Khu Phố 3, Phường Thới An, TpHCM.": {
+      "en": "C94 KNO FOR AN, The Private Lecture Line, 3rd Street, AND AN, TpHCM.",
+      "zh": "C94 KNO for AN,\"私人讲座线\",\"三街\"和\"AN\",TpHCM."
+    },
+    "CHUYỂN KHO XƯỞNG": {
+      "en": "Warehouse & Factory Relocation",
+      "zh": "仓库与工厂搬迁"
+    },
+    "CHUYỂN NHÀ": {
+      "en": "Moving Services",
+      "zh": "搬家服务"
+    },
+    "CHUYỂN NHÀ TRỌN GÓI": {
+      "en": "Full-Service Moving",
+      "zh": "一站式搬家服务"
+    },
+    "CHUYỂN VĂN PHÒNG": {
+      "en": "Office Relocation",
+      "zh": "办公室搬迁"
+    },
+    "CHÍNH SÁCH": {
+      "en": "POLICIES",
+      "zh": "政策"
+    },
+    "Cam kết của chúng tôi": {
+      "en": "Our Commitments",
+      "zh": "我们的承诺"
+    },
+    "Carton": {
+      "en": "Carton",
+      "zh": "纸箱"
+    },
+    "Chat Zalo Vận Tải Lưu Lê": {
+      "en": "Chat with Luu Le Transport on Zalo",
+      "zh": "通过 Zalo 联系 Luu Le 运输公司"
+    },
+    "Chi phí phụ thuộc vị trí và phương tiện cần sử dụng.": {
+      "en": "Place-based and vehicles costs need to be used.",
+      "zh": "需要使用基于地点和车辆的费用。"
+    },
+    "Chuyển kho xưởng Hà Nội → Sài Gòn": {
+      "en": "Warehouse & Factory Relocation from Hanoi to Saigon",
+      "zh": "从河内搬迁仓库与工厂至西贡"
+    },
+    "Chuyển kho xưởng Sài Gòn → Hà Nội": {
+      "en": "Warehouse & Factory Relocation from Saigon to Hanoi",
+      "zh": "从西贡搬迁仓库与工厂至河内"
+    },
+    "Chuyển kho xưởng TpHCM": {
+      "en": "Warehouse & Factory Relocation in Ho Chi Minh City",
+      "zh": "胡志明市仓库与工厂搬迁"
+    },
+    "Chuyển nhà Bắc Nam": {
+      "en": "North–South Moving Services",
+      "zh": "南北搬家服务"
+    },
+    "Chuyển nhà Hà Nội → Sài Gòn": {
+      "en": "Moving from Hanoi to Saigon",
+      "zh": "从河内搬家至西贡"
+    },
+    "Chuyển nhà Sài Gòn → Hà Nội": {
+      "en": "Moving from Saigon to Hanoi",
+      "zh": "从西贡搬家至河内"
+    },
+    "Chuyển nhà Sài Gòn → Miền Bắc": {
+      "en": "Moving from Saigon to Northern Vietnam",
+      "zh": "从西贡搬家至越南北部"
+    },
+    "Chuyển nhà Sài Gòn → Miền Trung": {
+      "en": "Moving from Saigon to Central Vietnam",
+      "zh": "从西贡搬家至越南中部"
+    },
+    "Chuyển nhà Sài Gòn → Miền Tây Nam Bộ": {
+      "en": "Moving from Saigon to Southwest Vietnam",
+      "zh": "从西贡搬家至越南西南部"
+    },
+    "Chuyển nhà Sài Gòn → Tây Nguyên": {
+      "en": "Republic of Saigon",
+      "zh": "西贡共和国"
+    },
+    "Chuyển nhà TpHCM": {
+      "en": "Moving Services in Ho Chi Minh City",
+      "zh": "胡志明市搬家服务"
+    },
+    "Chuyển văn phòng Hà Nội → Sài Gòn": {
+      "en": "Office Relocation from Hanoi to Saigon",
+      "zh": "从河内搬迁办公室至西贡"
+    },
+    "Chuyển văn phòng Sài Gòn → Hà Nội": {
+      "en": "Office Relocation from Saigon to Hanoi",
+      "zh": "从西贡搬迁办公室至河内"
+    },
+    "Chuyển văn phòng TpHCM": {
+      "en": "Office Relocation in Ho Chi Minh City",
+      "zh": "胡志明市办公室搬迁"
+    },
+    "Chát AI Vận Tải Lưu Lê": {
+      "en": "Ale Media Media",
+      "zh": "Ale 媒体"
+    },
+    "Chát Zalo Vận Tải Lưu Lê": {
+      "en": "Chat with Luu Le Transport on Zalo",
+      "zh": "通过 Zalo 联系 Luu Le 运输公司"
+    },
+    "Chân máy.": {
+      "en": "Machine's foot.",
+      "zh": "机器脚."
+    },
+    "Chính sách bảo mật thông tin": {
+      "en": "Privacy Policy",
+      "zh": "隐私政策"
+    },
+    "Chính sách công ty": {
+      "en": "Company Policy",
+      "zh": "公司政策"
+    },
+    "Chính sách thanh toán": {
+      "en": "Payment Policy",
+      "zh": "付款政策"
+    },
+    "Chính sách đền bù thiệt hại": {
+      "en": "Damage Compensation Policy",
+      "zh": "货损赔偿政策"
+    },
+    "Chỉ cần gửi:": {
+      "en": "Just send:",
+      "zh": "只是发送:"
+    },
+    "Chỉ cần xác định rõ 5 yếu tố trên, việc báo giá": {
+      "en": "Just specify these five elements, price notice.",
+      "zh": "只要具体说明这五个要素,价格通知."
+    },
+    "Chứng từ": {
+      "en": "Certificate",
+      "zh": "证书"
+    },
+    "Copyright 2026 © Vận Tải Lưu Lê": {
+      "en": "Copyright 2026 © Media",
+      "zh": "版权 2026 © 媒体"
+    },
+    "Các bộ phận nhô ra.": {
+      "en": "The parts come out.",
+      "zh": "诸部分出."
+    },
+    "Các hạng mục chính được thống nhất trước khi vận chuyển.": {
+      "en": "The main category was unified before the transport.",
+      "zh": "主要类别在运输前统一."
+    },
+    "Các mặt hàng đóng thùng, hàng tiêu dùng, hàng gia dụng, phụ kiện, sản phẩm phân phối đại lý… vẫn có thể được ghép chung tuyến nếu đáp ứng điều kiện vận chuyển.": {
+      "en": "Binned goods, consumer goods, household goods, accessories, dealership products... can still be paired on the same line if it meets shipping conditions.",
+      "zh": "被捆绑的货物,消费品,家用物品,配件,经销商的产品,如果符合航运条件,仍然可以在同一条线路上配对."
+    },
+    "Cám ơn bạn đã gửi thông tin. Chúng tôi sẽ liên hệ lại trong thời gian sớm nhất!": {
+      "en": "Thank you for sending the information. We'll be in touch as soon as we can!",
+      "zh": "谢谢你送来情报 我们会尽快保持联系的!"
+    },
+    "Câu hỏi thường gặp khi gửi hàng từ TP.HCM đi Hà Tĩnh": {
+      "en": "The question is common when sending from TP.HCM to Han Jing",
+      "zh": "这个问题在从TP.HCM发送到韩晶时很常见."
+    },
+    "Có hay không.": {
+      "en": "Yes or no.",
+      "zh": "是或无."
+    },
+    "Có kế hoạch xuất hàng chủ động.": {
+      "en": "There's an active delivery plan.",
+      "zh": "有积极的交付计划."
+    },
+    "Có nhiều pallet.": {
+      "en": "There's plenty of pallet.",
+      "zh": "盘子多."
+    },
+    "Có thế mạnh vận chuyển đường dài Bắc – Trung – Nam": {
+      "en": "It could be strong to transport the long North – Middle – Male",
+      "zh": "运输长的北-中-男性可能很强"
+    },
+    "Có thể bao gồm:": {
+      "en": "It may include:",
+      "zh": "它可包括:"
+    },
+    "Có thể bố trí xe lấy tận nơi tùy địa chỉ và loại hàng.": {
+      "en": "The car can be loaded to remove all the addresses and items.",
+      "zh": "该车可以被装入去除所有地址和物品."
+    },
+    "Có thể nhận hàng ghép nếu loại hàng phù hợp.": {
+      "en": "You can pick up the pieces if the product fits.",
+      "zh": "如果产品适合的话,可以取出棋子."
+    },
+    "Có thể nhận sau khi kiểm tra kích thước, hình ảnh và phương án nâng hạ.": {
+      "en": "It is possible to receive after checking the size, image, and subsurface options.",
+      "zh": "在检查大小、图像和地表下选项后,可以接收。"
+    },
+    "Có thể phục vụ nhu cầu định kỳ": {
+      "en": "Can Serve Periodic Needs",
+      "zh": "可以满足定期需求"
+    },
+    "Có thể tránh được việc bố trí thêm thiết bị không cần thiết.": {
+      "en": "The layout of extra unnecessary equipment could be avoided.",
+      "zh": "多余设备的布局可以避免。"
+    },
+    "Có thể tư vấn vận chuyển đến khu vực phía Nam Hà Tĩnh/Vũng Áng dựa trên địa chỉ thực tế và điều kiện giao nhận.": {
+      "en": "It is possible to advise transports to the southern region of Han Jing/Kanghang based on the actual address and the receiving conditions.",
+      "zh": "可根据实际住址和接收条件,向汉口/江上等地的南部地区提供运输咨询."
+    },
+    "Có thể tổ chức giao tận nơi theo địa chỉ cụ thể.": {
+      "en": "It's possible to be delivered at specific addresses.",
+      "zh": "可以在特定地址发送."
+    },
+    "Có thể xem xét ghép hàng.": {
+      "en": "We can look at the assembly.",
+      "zh": "我们可以看看集会。"
+    },
+    "Có thể xử lý từ đầu lấy đến đầu giao": {
+      "en": "We can handle it from the beginning.",
+      "zh": "我们可以从头开始处理"
+    },
+    "Có xe nâng hoặc nhân công hay không.": {
+      "en": "There are lifts or workers.",
+      "zh": "有电梯或工人。"
+    },
+    "Có xe nâng tại đầu giao không.": {
+      "en": "There's a lift at the intersection.",
+      "zh": "路口有电梯"
+    },
+    "Có xe nâng ở TP.HCM không?": {
+      "en": "Is there a lift at TP.HCM?",
+      "zh": "TP.HCM有电梯吗?"
+    },
+    "Có.": {
+      "en": "Yes.",
+      "zh": "对"
+    },
+    "Công Ty TNHH Vận Tải Lưu Lê | Người ĐDPL: Lê Quốc Chung | GPKD số: 0313 728 647 | Ngày cấp: 31 - 03 - 2016 | Nơi cấp: Sở Kế Hoạch và Đầu Tư TpHCM.": {
+      "en": "NHHH Media Media CBS CBS CENTER: Common National Archives GPKD Digital: 0313 728 647 01 Level Day: 31-3-1601 Places: Department of Staff and Investment TpHCM.",
+      "zh": "NHH Media Media CBS CBS CENTER:通用国家档案 GPKD Digital:0313 728 647 01 Level Day:31-3-1601 地点:人事和投资部 TpHCM."
+    },
+    "Cước tuyến chính": {
+      "en": "Main Line",
+      "zh": "主线"
+    },
+    "Cần bọc bảo vệ bề mặt.": {
+      "en": "We need surface protection.",
+      "zh": "我们需要地面保护"
+    },
+    "Cần giao nhiều địa chỉ.": {
+      "en": "Need to deliver many addresses.",
+      "zh": "需要提供许多地址。"
+    },
+    "Cần tính đủ xe lấy, tuyến chính và xe giao mới so sánh chính xác.": {
+      "en": "It takes enough cars to obtain, main lines and transport vehicles to accurately compare.",
+      "zh": "它需要足够的车去获得,干线和运输车辆来精确地进行比较."
+    },
+    "Cần đủ:": {
+      "en": "Enough:",
+      "zh": "够了:"
+    },
+    "DMCA.com Protection Status": {
+      "en": "DMCA.com Protection UTC",
+      "zh": "DMCA.com 保护世界协调世界时"
+    },
+    "Do vậy,": {
+      "en": "So,",
+      "zh": "这么说吧"
+    },
+    "Doanh nghiệp gửi hàng nhiều lần có thể xây quy trình ổn định hơn để giảm thời gian làm việc ở từng đơn.": {
+      "en": "Commercially sending items can build more stable processes to reduce the working time on individual singles.",
+      "zh": "以商业方式发送物品可以建立更稳定的流程来缩短单个单曲的工作时间."
+    },
+    "Doanh nghiệp gửi thường xuyên nên cố gắng sử dụng các quy cách pallet ổn định.": {
+      "en": "Businesses sent regularly should try to use the rules of pallet stability.",
+      "zh": "定期派来的企业应努力使用托盘稳定的规则。"
+    },
+    "Dài × rộng × cao.": {
+      "en": "It's a long, long life.",
+      "zh": "长活相去."
+    },
+    "DỊCH VỤ CHÍNH": {
+      "en": "MAIN SERVICES",
+      "zh": "主要服务"
+    },
+    "Dịch vụ vận chuyển chính": {
+      "en": "Main Transport Service",
+      "zh": "主要运输事务处"
+    },
+    "Dịch vụ vận chuyển hàng hóa": {
+      "en": "Freight Transportation Services",
+      "zh": "货物运输服务"
+    },
+    "Dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnh": {
+      "en": "Transport Service from TP.HCM to Han Jing",
+      "zh": "从TP.HCM到韩晶的运输服务"
+    },
+    "EMAIL": {
+      "en": "Email",
+      "zh": "电子邮箱"
+    },
+    "Email Vận Tải Lưu Lê": {
+      "en": "Archived Transport",
+      "zh": "存档运输"
+    },
+    "Facebook": {
+      "en": "Facebook",
+      "zh": "脸书"
+    },
+    "Facebook Vận Tải Lưu Lê": {
+      "en": "Archived Download Facebook",
+      "zh": "已存档下载 Facebook"
+    },
+    "GIẢI PHÁP": {
+      "en": "Solutions",
+      "zh": "解决方案"
+    },
+    "GIỚI THIỆU": {
+      "en": "PORTUGUESE",
+      "zh": "葡萄牙"
+    },
+    "Ga Sóng Thần → Ga Vinh": {
+      "en": "The Gods Waves (10). Gazing",
+      "zh": "神风波(10). 凝视"
+    },
+    "Giá vận chuyển hàng từ TP.HCM đi Hà Tĩnh gồm những khoản nào?": {
+      "en": "What is the amount of freight from TP.HCM to Han Jing?",
+      "zh": "从TP.HCM到韩晶的运费是多少?."
+    },
+    "Go": {
+      "en": "Go",
+      "zh": "走开"
+    },
+    "GÓC TƯ VẤN": {
+      "en": "Advice & Guides",
+      "zh": "咨询与指南"
+    },
+    "Gọi Hotline Vận Tải Lưu Lê 0909 81 6625": {
+      "en": "Call Hotline Media 0909 81 6625",
+      "zh": "拨打热线"
+    },
+    "Gửi": {
+      "en": "Send",
+      "zh": "发送"
+    },
+    "Gửi hàng Bình Dương → Miền Bắc": {
+      "en": "\"Presidents of the Pacific\" — North",
+      "zh": "\"太平洋主席\"——北方"
+    },
+    "Gửi hàng Bình Phước → Miền Bắc": {
+      "en": "\"Presidents of Peace\" — North",
+      "zh": "\"和平总统\"——北方."
+    },
+    "Gửi hàng Bắc Giang → Miền Nam": {
+      "en": "Send North Jiang River South",
+      "zh": "南送北江河去 南送北江河去"
+    },
+    "Gửi hàng Bắc Ninh → Miền Nam": {
+      "en": "Send North Ning No. South",
+      "zh": "派北宁号南去"
+    },
+    "Gửi hàng Hà Nam → Miền Nam": {
+      "en": "Send Han Nam South",
+      "zh": "派汉南南去"
+    },
+    "Gửi hàng Hà Nội – Sài Gòn": {
+      "en": "Ship from Hanoi to Saigon",
+      "zh": "从河内寄货至西贡"
+    },
+    "Gửi hàng Hưng Yên → Miền Nam": {
+      "en": "Send the Peace Line",
+      "zh": "发送和平线"
+    },
+    "Gửi hàng Hải Dương → Miền Nam": {
+      "en": "Send Ocean- > Southern",
+      "zh": "发送海洋 - > 南部"
+    },
+    "Gửi hàng Hải Phòng → Miền Nam": {
+      "en": "Send Customer Room- > Southern",
+      "zh": "发送客户室 -- > 南部"
+    },
+    "Gửi hàng Long An → Miền Bắc": {
+      "en": "Send Long An- > North",
+      "zh": "发送长安 -- > 北区"
+    },
+    "Gửi hàng Nam Định → Miền Nam": {
+      "en": "Send South Korea",
+      "zh": "发送韩国"
+    },
+    "Gửi hàng Ninh Bình → Miền Nam": {
+      "en": "\"September New York\".",
+      "zh": "\"9月纽约\"."
+    },
+    "Gửi hàng Phú Thọ → Miền Nam": {
+      "en": "Send Funky T-Bian",
+      "zh": "发送 Funky T-Bian"
+    },
+    "Gửi hàng Quảng Ninh → Miền Nam": {
+      "en": "Send Ningu Line",
+      "zh": "发送宁古行"
+    },
+    "Gửi hàng Sài Gòn – Hà Nội": {
+      "en": "Ship from Saigon to Hanoi",
+      "zh": "从西贡寄货至河内"
+    },
+    "Gửi hàng Thái Nguyên → Miền Nam": {
+      "en": "Send Thai Yuan 06 South",
+      "zh": "南送泰元06号"
+    },
+    "Gửi hàng Tây Ninh → Miền Bắc": {
+      "en": "Send Western Ning",
+      "zh": "送西宁来"
+    },
+    "Gửi hàng Vĩnh Phúc → Miền Nam": {
+      "en": "\"Meet of the Wings\" — Southern",
+      "zh": "\"翼相会\"-南方."
+    },
+    "Gửi hàng Vũng Tàu → Miền Bắc": {
+      "en": "Send Chinese Row- > North",
+      "zh": "发送中文行 - > 北区"
+    },
+    "Gửi hàng từ TP.HCM đi khu vực Thành Sen và trung tâm Hà Tĩnh": {
+      "en": "Send the package from TP.HCM to the City of Sen and Central.",
+      "zh": "将包裹从TP.HCM发送到仙和中城."
+    },
+    "Gửi hàng Đồng Nai → Miền Bắc": {
+      "en": "Send bronze Nai : North",
+      "zh": "送出青铜乃:北去."
+    },
+    "Gửi xe máy Bắc Nam": {
+      "en": "North–South Motorcycle Shipping",
+      "zh": "南北摩托车托运"
+    },
+    "Gửi đủ 7 thông tin trên qua": {
+      "en": "Send enough 7 of these information via",
+      "zh": "通过下列途径发送足够7份这类信息:"
+    },
+    "HOTLINE": {
+      "en": "Hotline",
+      "zh": "服务热线"
+    },
+    "Hotline 0909 81 6625": {
+      "en": "Hotline 0909 81 6625",
+      "zh": "热线 0909 81 6625"
+    },
+    "Hotline báo giá: 0909 81 6625": {
+      "en": "Hotline Times: 0909 81 6625",
+      "zh": "热线时间:0909 81 6625"
+    },
+    "Hotline:": {
+      "en": "Hotline:",
+      "zh": "热线 :"
+    },
+    "HÌNH ẢNH": {
+      "en": "Photo Gallery",
+      "zh": "图片库"
+    },
+    "Hàng bán thành phẩm.": {
+      "en": "Sales.",
+      "zh": "销售."
+    },
+    "Hàng có hình dạng đặc biệt.": {
+      "en": "The package has a special shape.",
+      "zh": "包裹有特殊的外形."
+    },
+    "Hàng có nhiều kiện": {
+      "en": "The cargo is loaded.",
+      "zh": "货物已上膛。"
+    },
+    "Hàng có thể bốc thủ công sẽ khác pallet máy 1–2 tấn.": {
+      "en": "The item that can deliver the craft will differ from the machine pallet 1–2 tons.",
+      "zh": "能够交付飞行器的物品与机器托盘1至2吨不同。"
+    },
+    "Hàng có thể ghép với hàng khác hay cần đi riêng.": {
+      "en": "The item may be paired with another item or may need to go separately.",
+      "zh": "该物品可能与另一物品配对,或者可能需要分开去."
+    },
+    "Hàng có đóng pallet hay không.": {
+      "en": "Whether the package is close or not.",
+      "zh": "包是否关闭 。"
+    },
+    "Hàng cần giao nhanh hơn.": {
+      "en": "The cargo needs to be delivered faster.",
+      "zh": "货物需要更快交付."
+    },
+    "Hàng cần giao xuống kho hay chỉ giao trên xe.": {
+      "en": "The supplies need to be delivered to the depot or only delivered in the car.",
+      "zh": "用品需要运送到仓库,或仅在车上运送。"
+    },
+    "Hàng cần hạn chế số lần bốc dỡ.": {
+      "en": "The cargo needs to limit the number of lifts.",
+      "zh": "货物需要限制起重机的数量."
+    },
+    "Hàng doanh nghiệp": {
+      "en": "Business cargo",
+      "zh": "企业货运"
+    },
+    "Hàng dễ trầy": {
+      "en": "The goods are scratchy.",
+      "zh": "货好痒."
+    },
+    "Hàng hóa thông thường": {
+      "en": "General Cargo",
+      "zh": "普通货物"
+    },
+    "Hàng lẻ TP.HCM đi Hà Tĩnh có nhận không?": {
+      "en": "Do TP.HCM singles go to Han Jing?",
+      "zh": "TP.HCM单曲去韩晶吗?."
+    },
+    "Hàng máy móc hoặc vài tấn nên thông báo trước thay vì yêu cầu xe ngay trong thời gian quá ngắn.": {
+      "en": "Machines or a few tonnes should be announced rather than demanding the car in such a short time.",
+      "zh": "应当宣布机器或几吨,而不是在这么短的时间内要求车辆。"
+    },
+    "Hàng nhẹ, cồng kềnh cần xem xét theo thể tích.": {
+      "en": "Light cargo, Mead Mead need to look at it in volume.",
+      "zh": "轻货物,米德米德需要从量上看."
+    },
+    "Hàng nào nên cân nhắc đi đường sắt?": {
+      "en": "What should be considered by the railroad?",
+      "zh": "铁路应该考虑什么?"
+    },
+    "Hàng nặng từ TP.HCM đi Hà Tĩnh tính cước như thế nào?": {
+      "en": "How does the heavy load from TP.HCM go to Han Jingung?",
+      "zh": "TP.HCM的重担怎么到韩正?."
+    },
+    "Hàng pallet": {
+      "en": "pallet Row",
+      "zh": "托盘行"
+    },
+    "Hàng phục vụ bảo trì nhà máy.": {
+      "en": "The factory service.",
+      "zh": "工厂服务."
+    },
+    "Hàng thương mại và hàng đại lý": {
+      "en": "Commercials and Products",
+      "zh": "商业和产品"
+    },
+    "Hàng đóng pallet rất phù hợp với những lô cần sử dụng xe nâng.": {
+      "en": "The goods of pallet are consistent with the required lifts.",
+      "zh": "托盘货物符合规定的起重机."
+    },
+    "Hàng được phân loại và chuẩn bị cho tuyến vận chuyển chính.": {
+      "en": "The package is classified and prepared for the main transport route.",
+      "zh": "该包裹被分类并准备用于主要运输路线."
+    },
+    "Hãy cung cấp kích thước và trọng lượng pallet.": {
+      "en": "Give the size and weight pallet.",
+      "zh": "赐出大小并重盘."
+    },
+    "Hãy gửi thông tin lô hàng để Vận Tải Lưu Lê tính toàn bộ hành trình.": {
+      "en": "Send the shipment information to transport Liu for the entire journey.",
+      "zh": "发运信息运送刘全程."
+    },
+    "Hãy gửi ít nhất 5 thông tin:": {
+      "en": "Send at least five facts:",
+      "zh": "发送至少五个事实:"
+    },
+    "Hình dáng.": {
+      "en": "Shape.",
+      "zh": "形状。"
+    },
+    "Hình ảnh giúp xác định:": {
+      "en": "Can not open message",
+      "zh": "创建新邮件"
+    },
+    "HƯỚNG DẪN": {
+      "en": "Guides",
+      "zh": "指南"
+    },
+    "KHÁCH HÀNG": {
+      "en": "BIRTHER",
+      "zh": "比尔"
+    },
+    "Khi nào nên gửi hàng TP.HCM đi Hà Tĩnh bằng xe tải?": {
+      "en": "When should the TP.HCM shipment go to Han Jing by truck?",
+      "zh": "TP.HCM的货运什么时候用卡车去韩晶?."
+    },
+    "Kho khách hàng tại TP.HCM": {
+      "en": "Customer Archive at TP.HCM",
+      "zh": "TP.HCM 客户端存档"
+    },
+    "Khu kinh tế Vũng Áng hiện được định hướng phát triển mạnh về": {
+      "en": "The Economy Area is currently highly oriented in terms of",
+      "zh": "目前,经济领域的方向是:"
+    },
+    "Khung giờ kho nhận hàng.": {
+      "en": "Store time.",
+      "zh": "存储时间。"
+    },
+    "Khách báo trước càng đầy đủ, khả năng phát sinh càng thấp.": {
+      "en": "The more complete the forecast, the less likely it will develop.",
+      "zh": "预测越完整,发展的可能性就越小."
+    },
+    "Khách chỉ cần cung cấp:": {
+      "en": "Guests just to provide:",
+      "zh": "来宾仅提供:"
+    },
+    "Khách chỉ cần gửi vị trí lấy để được tính phương án.": {
+      "en": "The guests just need to send the position taken to be calculated plan.",
+      "zh": "宾客只需送出所选位置来计算出计划."
+    },
+    "Khách có thể sử dụng dịch vụ xe lấy hàng tận nơi nếu phù hợp.": {
+      "en": "Guests can use car service to pick up the goods if appropriate.",
+      "zh": "客人可酌情使用汽车服务取货."
+    },
+    "Khách cần giao vào một thời gian cụ thể.": {
+      "en": "Guests need to deliver at a specific time.",
+      "zh": "客人需要在特定时间送货."
+    },
+    "Khách doanh nghiệp gửi hàng đi Hà Tĩnh được hỗ trợ như thế nào?": {
+      "en": "How are business customers sending to Han Jing supported?",
+      "zh": "寄往韩晶的商务客户如何支持?."
+    },
+    "Khách gửi thường xuyên có thể thống nhất lịch để kho chủ động chuẩn bị hàng.": {
+      "en": "Frequently, regular guests can unify their schedules so that the main store will be prepared.",
+      "zh": "经常,常客可以统一行程,使主店准备好."
+    },
+    "Khách gửi thường xuyên nên cung cấp khối lượng trung bình và tần suất để Lưu Lê xây phương án phù hợp.": {
+      "en": "Regular senders should provide medium and frequency mass for Liu Liu to build appropriate options.",
+      "zh": "定期发送者应当为刘某提供中度和频率质量,以构建适当的选项."
+    },
+    "Khách hàng chỉ cần cung cấp": {
+      "en": "Customers Just Give",
+      "zh": "顾客只是给"
+    },
+    "Khách hàng không bắt buộc phải tự mang hàng ra ga hay tự tìm xe giao ở đầu Hà Tĩnh.": {
+      "en": "Customers are not obliged to take the cargo to the station or find the delivery car at the head of Han Jing.",
+      "zh": "客户无需将货物运入站内,或到韩晶站头找到快递车."
+    },
+    "Khách hàng không nhất thiết phải có hàng vài tấn mới sử dụng được dịch vụ.": {
+      "en": "Customers do not need to have a few tons to use their services.",
+      "zh": "客户使用服务不需要几吨."
+    },
+    "Khách không nhất thiết phải tự đưa hàng ra ga hoặc tự tìm phương tiện giao tại Hà Tĩnh.": {
+      "en": "Guests do not need to deliver the supplies themselves to the station or find their own transportation at Han Jing.",
+      "zh": "来宾无需亲自将物资送到站内,也不需要自己在汉口找到交通工具."
+    },
+    "Khách nên gửi kích thước từng kiện.": {
+      "en": "Guests should send the size of each lawsuit.",
+      "zh": "客人应送出每起诉讼的大小."
+    },
+    "Không phải trường hợp nào cũng vậy.": {
+      "en": "Not all cases are.",
+      "zh": "并不是所有的案件都是这样。"
+    },
+    "Không phải trường hợp nào thuê một xe tải chạy xuyên tuyến cũng tối ưu.": {
+      "en": "It's not always the case that it's optimum to rent a cross-line truck.",
+      "zh": "租一款跨线货车并非总能达到最佳效果."
+    },
+    "Không yêu cầu giao hỏa tốc.": {
+      "en": "No express delivery required.",
+      "zh": "无需快递。"
+    },
+    "Không.": {
+      "en": "Nope.",
+      "zh": "没有"
+    },
+    "Khả năng bố trí xe đầu giao.": {
+      "en": "Transmission car layout.",
+      "zh": "传动车布局."
+    },
+    "Khả năng đóng pallet.": {
+      "en": "The ability to close the pallet.",
+      "zh": "关闭托盘的能力."
+    },
+    "Kích thước hoặc m³": {
+      "en": "Size or m3",
+      "zh": "大小或立方米"
+    },
+    "Kích thước kiện lớn nhất.": {
+      "en": "The biggest size.",
+      "zh": "最大尺寸."
+    },
+    "Kích thước được tính sau khi đã đóng gói.": {
+      "en": "Size was calculated after being packed.",
+      "zh": "大小在被打包后被计算出."
+    },
+    "Kết nối với Vận Tải Lưu Lê qua các kênh chính thức.": {
+      "en": "Connect with Luu Le Transport through our official channels.",
+      "zh": "通过官方渠道联系 Luu Le 运输公司。"
+    },
+    "LIÊN HỆ": {
+      "en": "GREEW",
+      "zh": "希腊"
+    },
+    "LIÊN KẾT": {
+      "en": "CONNECT WITH US",
+      "zh": "联系我们"
+    },
+    "Linh kiện.": {
+      "en": "Supplies.",
+      "zh": "用品费。"
+    },
+    "Liên hệ Vận Tải Lưu Lê": {
+      "en": "Media Media Contact",
+      "zh": "媒体联系人"
+    },
+    "Liên hệ dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnh": {
+      "en": "Contact shipping services from TP.HCM to Han Jing",
+      "zh": "联系TP.HCM至韩晶的航运服务"
+    },
+    "Logo Vận Tải Lưu Lê": {
+      "en": "Archived Transportation",
+      "zh": "存档运输"
+    },
+    "Loại hàng.": {
+      "en": "Kind of.",
+      "zh": "有点"
+    },
+    "Là máy móc hoặc thiết bị.": {
+      "en": "It's machines or equipment.",
+      "zh": "这是机器或设备。"
+    },
+    "Lô hàng chưa lớn.": {
+      "en": "The shipment's not big yet.",
+      "zh": "货还没大呢"
+    },
+    "Lúc này không thể chỉ lấy 1.000 kg để đánh giá chi phí vì hàng đang chiếm tới 10 m³ không gian.": {
+      "en": "At this point, it is not possible to just take 1,000 kilograms to assess the cost because the goods are taking up to 10 m3 spaces.",
+      "zh": "此时,由于货物占用了多达10平米的空地,因此不可能只用1 000公斤来评估成本。"
+    },
+    "Lưu Lê có thêm thời gian để lựa chọn phương tiện và lịch vận chuyển phù hợp.": {
+      "en": "Liu Liu has more time to select the appropriate means and travel schedule.",
+      "zh": "刘 Liu有更多时间选择合适的手段和出行日程."
+    },
+    "Lưu Lê có thể tổ chức toàn bộ hành trình theo phương án đã thống nhất.": {
+      "en": "Liu La can organize the entire journey according to a unified plan.",
+      "zh": "刘拉可以按照统一计划组织全程."
+    },
+    "Lưu Lê khai thác các phương án vận chuyển kết hợp giữa đường sắt và xe tải, phù hợp với hàng có khối lượng lớn.": {
+      "en": "Liu La exploits transport options that combine railroads and trucks, consistent with large mass shipments.",
+      "zh": "刘拉利用铁路与货车相结合的运输选项,与大型批量运输保持一致."
+    },
+    "Lưu Lê sẽ kiểm tra lịch phù hợp trước khi xác nhận nhận hàng.": {
+      "en": "Liu Li will check the schedule accordingly before confirming the cargo.",
+      "zh": "刘力在确认货物前,会相应检查进度表."
+    },
+    "Lưu Lê sẽ tính trên": {
+      "en": "Liu Li will count on",
+      "zh": "刘力会放心的"
+    },
+    "Lưu Lê tính dựa trên kg, m³, địa chỉ và điều kiện bốc xếp thay vì áp một giá cho mọi loại hàng.": {
+      "en": "Liu Levi is based on kilograms, m3, address and conditions rather than a price for all rows.",
+      "zh": "刘列维基于公斤,m3,地址和条件,而不是所有行的价格."
+    },
+    "Lịch tàu tại thời điểm gửi.": {
+      "en": "The train schedule at the time of the deposit.",
+      "zh": "押金时的列车时刻表."
+    },
+    "Muốn được báo giá đi Hà Tĩnh nhanh, khách chỉ cần gửi 7 thông tin": {
+      "en": "If you want to be told the price of going to Han Jing, you just have to send seven.",
+      "zh": "欲知去汉所取之价,只得出出七分."
+    },
+    "Máy có:": {
+      "en": "Host:",
+      "zh": "主机 :"
+    },
+    "Máy cơ khí.": {
+      "en": "Engines.",
+      "zh": "发动机"
+    },
+    "Máy gia công.": {
+      "en": "The Home Machine.",
+      "zh": "家用机器(英语:Home Machine)."
+    },
+    "Máy móc là nhóm hàng mà Lưu Lê khuyến nghị khách": {
+      "en": "Machines are the cargo group Liu recommended the guests",
+      "zh": "机器是货组 刘推荐客人"
+    },
+    "Máy móc và thiết bị": {
+      "en": "Machines and Devices",
+      "zh": "机器和装置"
+    },
+    "Máy móc đã đóng pallet hoặc kiện gỗ.": {
+      "en": "The machine closed the pallet or sued the wood.",
+      "zh": "机器关闭了托盘或起诉了木头。"
+    },
+    "Máy móc, pallet, vật tư sản xuất và những lô vài tấn là nhóm cần nhiều hơn một dịch vụ “chành xe” thông thường.": {
+      "en": "Machines, pallet, items produced and several tons were the group that needed more than a “registering of conventional EDU service.",
+      "zh": "机器、货盘、生产的物品和多吨是需要 \" 登记常规EDU服务 \" 的一类。"
+    },
+    "Máy móc, thiết bị": {
+      "en": "Machinery & Equipment",
+      "zh": "机械设备"
+    },
+    "Máy sản xuất.": {
+      "en": "Producer.",
+      "zh": "监制."
+    },
+    "Máy đóng gói.": {
+      "en": "Packing machine.",
+      "zh": "包装机."
+    },
+    "Mạng xã hội Vận Tải Lưu Lê": {
+      "en": "Archived Social Network",
+      "zh": "存档社会网络"
+    },
+    "Mỗi Chuyến Hàng": {
+      "en": "Every Shipment",
+      "zh": "每一票货物"
+    },
+    "Một Niềm Tin": {
+      "en": "A Promise of Trust",
+      "zh": "一份信任"
+    },
+    "Một báo giá thực tế thường phải xét:": {
+      "en": "A real price notice often has to consider:",
+      "zh": "实际价格通知往往必须考虑:"
+    },
+    "Một khách cá nhân gửi 5 thùng hàng và một doanh nghiệp gửi hàng mỗi tuần là hai nhu cầu hoàn toàn khác nhau.": {
+      "en": "One individual sends 5 barrels and a weekly delivery business are two completely different needs.",
+      "zh": "一人发送5桶和每周交货业务是两个完全不同的需求。"
+    },
+    "Một máy 1 tấn nhưng có kích thước gọn sẽ có phương án vận chuyển khác một máy cũng 1 tấn nhưng dài hoặc có trọng tâm cao.": {
+      "en": "A 1 ton machine but in a compact size would have a different transport plan a machine also a ton but long or high focus.",
+      "zh": "一台1吨但尺寸很紧凑的机器将有不同的运输计划,一台同样是一吨但长或高焦的机器。"
+    },
+    "Một máy:": {
+      "en": "One Machine:",
+      "zh": "一个机器:"
+    },
+    "Một phương án thực tế có thể tổ chức theo chuỗi:": {
+      "en": "A practical solution can be held in sequence:",
+      "zh": "实际解决办法可以按顺序进行:"
+    },
+    "Một điểm giao ở khu vực thuận tiện và một điểm giao xa tuyến chính sẽ có chi phí khác nhau.": {
+      "en": "A intersection in the convenient area and a main route intersection will have different costs.",
+      "zh": "方便地段的相接点和主要路线相接点将具有不同的成本."
+    },
+    "Một đầu mối điều phối": {
+      "en": "A Communication",
+      "zh": "来文"
+    },
+    "Mở menu": {
+      "en": "Open menu",
+      "zh": "打开菜单"
+    },
+    "Mở tư vấn AI": {
+      "en": "Open Advisory AI",
+      "zh": "开放咨询AI"
+    },
+    "Mục tiêu không phải chọn phương tiện đắt hay rẻ nhất ngay từ đầu mà là chọn": {
+      "en": "The goal is not to choose the most expensive vehicle from the beginning but to choose",
+      "zh": "目标不是从一开始就选择最昂贵的车辆 而是选择"
+    },
+    "Nguyên liệu đóng bao.": {
+      "en": "Covered materials.",
+      "zh": "被封装的材料."
+    },
+    "Ngày lễ/Tết.": {
+      "en": "Holiday.",
+      "zh": "节日"
+    },
+    "Ngày xe lấy hàng.": {
+      "en": "The day of the pickup.",
+      "zh": "搭车的日子"
+    },
+    "Người liên hệ nhận hàng.": {
+      "en": "Contactee picks up.",
+      "zh": "接触者接起."
+    },
+    "Người nhận kiểm tra và xác nhận theo hình thức giao nhận đã thỏa thuận.": {
+      "en": "The receiver checked and confirmed in the form of the agreement protocol.",
+      "zh": "接收器以协议协议的形式检查并确认。"
+    },
+    "Ngược lại, cũng không phải cứ đi đường sắt là rẻ hơn.": {
+      "en": "On the contrary, it is also not cheaper to travel by rail.",
+      "zh": "相反地,乘坐铁路旅行也不便宜."
+    },
+    "Nhưng cùng pallet đó, nếu người nhận không có thiết bị nâng hạ thì cần bố trí thêm phương án phù hợp.": {
+      "en": "But the same pallet, if the receiver doesn't have the lift gear, needs to set up more options.",
+      "zh": "但是,同一个托盘,如果接收器没有起重设备,需要设置更多的选项."
+    },
+    "Nhập nội dung cần tìm...": {
+      "en": "Import Contents to Find...",
+      "zh": "导入要查找的内容..."
+    },
+    "Những lưu ý chung": {
+      "en": "General Information",
+      "zh": "一般须知"
+    },
+    "Những thao tác nhỏ này giúp quá trình kiểm đếm và giao hàng nhanh hơn.": {
+      "en": "These small operations help to speed up the counting and delivery process.",
+      "zh": "这些小型行动有助于加快计票和交付过程。"
+    },
+    "Những thông tin tưởng như nhỏ này lại ảnh hưởng trực tiếp đến chi phí.": {
+      "en": "This small information directly affects the cost.",
+      "zh": "这种小信息直接影响到成本."
+    },
+    "Nâng hạ": {
+      "en": "Raise",
+      "zh": "提升"
+    },
+    "Nên ghi:": {
+      "en": "Should write:",
+      "zh": "应写:"
+    },
+    "Nên sử dụng thùng đủ cứng, không dùng thùng đã bị mềm hoặc ẩm.": {
+      "en": "The cans should be used hard enough, not using soft or moist.",
+      "zh": "罐子应该用得足够硬,不要用软或湿."
+    },
+    "Nên đánh số:": {
+      "en": "You should number:",
+      "zh": "您应该编号 :"
+    },
+    "Nặng.": {
+      "en": "Heavy.",
+      "zh": "重来."
+    },
+    "Nếu bạn đang cần gửi hàng từ TP.HCM đi Hà Tĩnh,": {
+      "en": "If you're in need of a delivery from TP.HCM to Han Jing,",
+      "zh": "如果你需要从TP.HCM送到韩晶"
+    },
+    "Nếu có 300 kg hôm nay và thêm 700 kg ngày mai, trong nhiều trường hợp có thể gom thành một đợt.": {
+      "en": "If there are 300 kilograms today and another 700 kilograms tomorrow, in many cases it can be rounded up in one wave.",
+      "zh": "如果今天有300公斤,明天再有700公斤,那么在许多情况下,它可以被围成一波。"
+    },
+    "Nếu cần Lưu Lê bố trí nâng hạ, chi phí sẽ được xác định theo đơn hàng.": {
+      "en": "If you need Liu to set the upgrade, the cost will be determined by order.",
+      "zh": "需要刘作人设置升级的,费用由订单决定."
+    },
+    "Nếu hai đầu đều có xe nâng, hãy báo ngay.": {
+      "en": "If both ends have lifts, report immediately.",
+      "zh": "如果两端都有升降机,立即报告."
+    },
+    "Nếu hàng cần giao trước một ngày cụ thể, hãy thông báo ngay khi yêu cầu báo giá.": {
+      "en": "If the delivery needs a specific day ahead of you, report the price as soon as you ask for it.",
+      "zh": "如果送货需要提前一天就立即报告价款."
+    },
+    "Nếu hàng nhẹ nhưng cồng kềnh, thể tích sẽ ảnh hưởng nhiều hơn.": {
+      "en": "If the cargo is light, but the Mohammad, the volume will be more influential.",
+      "zh": "如果货物轻而易举,但\"穆罕默德\"号,该卷将更具影响力."
+    },
+    "Nếu hàng đã có xe nâng ở cả hai đầu, khách cần thông báo.": {
+      "en": "If the cargo has a lift at both ends, guests need to announce.",
+      "zh": "如果货物在两端有升降机,客人需要宣布."
+    },
+    "Nếu khách vẫn đang sử dụng tên địa chỉ cũ trên phiếu xuất kho hoặc giấy tờ nội bộ, có thể gửi kèm cả địa chỉ cũ và vị trí bản đồ.": {
+      "en": "If the guest is still using the former address name on stock exports or internal papers, the old address and the map location may be included.",
+      "zh": "如果来宾仍在股票出口或内部票据上使用前名地址,则可以包括旧地址和地图位置."
+    },
+    "Nếu không biết chính xác, nên lấy thông số kỹ thuật từ nhà sản xuất thay vì ước lượng quá sơ sài.": {
+      "en": "If you don't know exactly, you should take the specs from the manufacturer instead of over-estimating.",
+      "zh": "如果你不确切知道,你应该从制造商那里取出规格,而不是过高的估计."
+    },
+    "Nếu một lô hàng có tỷ trọng cao, trọng lượng thực tế thường là căn cứ quan trọng.": {
+      "en": "If a shipment is high in proportion, actual weight is often an important base.",
+      "zh": "如果装运量比例高,实际重量往往是重要的基数。"
+    },
+    "Nếu tổng trọng lượng chỉ 1.000 kg thì tỷ trọng tương đối thấp.": {
+      "en": "If the total weight is only 1,000 kg, the weight is relatively low.",
+      "zh": "如果总重量只有1000公斤,则重量相对较低."
+    },
+    "NỘI BỘ": {
+      "en": "Internal Portal",
+      "zh": "内部管理"
+    },
+    "Nội thất và hàng cồng kềnh": {
+      "en": "Interior & Rows",
+      "zh": "内置行"
+    },
+    "Pallet 1: 1,2 × 1 × 1 m – 600 kg.": {
+      "en": "Pallet 1:1.480.1 m – 600 kg.",
+      "zh": "花盘1:1.480.1米 – 600公斤."
+    },
+    "Pallet 2: 1,2 × 1 × 1,4 m – 850 kg.": {
+      "en": "Pallet 2:1.4.4.000 m – 850 kg.",
+      "zh": "花盘2:1.4.4.000米 –850公斤."
+    },
+    "Pallet 3: 1 × 1 × 0,8 m – 450 kg.": {
+      "en": "Pallet 3: 1 →10.0.8 m – 450 kg.",
+      "zh": "花盘3: 1~10.08米 – 450公斤."
+    },
+    "Phù hợp hàng doanh nghiệp và hàng nặng": {
+      "en": "Business and Heavy Rows Match",
+      "zh": "商业和重行匹配"
+    },
+    "Phương án đường bộ đáng cân nhắc nếu:": {
+      "en": "Road options are worth considering if:",
+      "zh": "如果:"
+    },
+    "Phụ kiện sản xuất.": {
+      "en": "The production accessories.",
+      "zh": "生产配件。"
+    },
+    "Phụ thuộc vào:": {
+      "en": "Depending on:",
+      "zh": "取决于:"
+    },
+    "Phụ thuộc:": {
+      "en": "Dependency:",
+      "zh": "依赖性 :"
+    },
+    "Phụ tùng công nghiệp.": {
+      "en": "Industrial parts.",
+      "zh": "工业部分。"
+    },
+    "Quan trọng nhất là không lựa chọn phương tiện theo cảm tính.": {
+      "en": "The most important thing is not to choose the means of being emotional.",
+      "zh": "最重要的是不要选择情绪化的手段."
+    },
+    "Quy trình vận chuyển hàng từ TP.HCM đi Hà Tĩnh tại Vận Tải Lưu Lê": {
+      "en": "The shipping process from TP.HCM to Han Jing at the Archives",
+      "zh": "从TP.HCM到档案馆的韩晶的运输过程"
+    },
+    "Quy đổi:": {
+      "en": "Composite:",
+      "zh": "复合:"
+    },
+    "Sau khi hàng đến đầu khu vực, phương tiện phù hợp được sử dụng để giao đến địa chỉ người nhận.": {
+      "en": "After the row reached the top of the area, suitable vehicles were used to deliver to the recipient's address.",
+      "zh": "排行到达地上后,使用相宜的车辆将接发者地址接发."
+    },
+    "Sau quá trình sắp xếp đơn vị hành chính năm 2025, hệ thống địa chỉ tại Hà Tĩnh đã có nhiều thay đổi và tỉnh hiện vận hành với 69 đơn vị hành chính cấp xã. Vì vậy, khi đặt dịch vụ, khách nên cung cấp": {
+      "en": "After the 2025 administrative unit settlement process, the address system in Han Jing has made many changes and the province currently operates with 69 social administrative units. So when setting services, guests should provide",
+      "zh": "2025年行政单位安置后,汉口的住址制度进行了多处修改,目前全省实行69个社会行政单位. 所以,在设置服务时,客人应该提供"
+    },
+    "So sánh:": {
+      "en": "Compare:",
+      "zh": "比较 :"
+    },
+    "Số kiện": {
+      "en": "Number of Packages",
+      "zh": "件数"
+    },
+    "Số lượng lớn.": {
+      "en": "Big number.",
+      "zh": "数大."
+    },
+    "Số pallet + kích thước từng pallet + trọng lượng từng pallet.": {
+      "en": "The number of pallet + the size of the individual pallet + the weight of the individual pallet.",
+      "zh": "托盘数+个人托盘大小+个人托盘重量."
+    },
+    "THÔNG BÁO": {
+      "en": "Announcements",
+      "zh": "公告"
+    },
+    "THÔNG TIN": {
+      "en": "INFORMATION",
+      "zh": "公司信息"
+    },
+    "TP.HCM – Hà Tĩnh là tuyến đường dài. Vì vậy, với lô hàng vài trăm kilogram trở lên, lựa chọn phương tiện có thể ảnh hưởng đáng kể đến tổng chi phí.": {
+      "en": "TP.HCM – Han Jing is a long route. So with a shipment of several hundred ups and ups, the option of vehicles can significantly affect the cost.",
+      "zh": "TP.HCM – 韩晶是一条长途. 因此,随着数百起起伏的货运,车辆的选择可以显著地影响成本."
+    },
+    "TRA CỨU GIÁ CƯỚC": {
+      "en": "CENTRAL",
+      "zh": "中央"
+    },
+    "TRA CỨU VẬN ĐƠN": {
+      "en": "TRACK SHIPMENT",
+      "zh": "查询运单"
+    },
+    "TRANG CHỦ": {
+      "en": "Home",
+      "zh": "首页"
+    },
+    "TUYỂN DỤNG": {
+      "en": "Careers",
+      "zh": "招聘"
+    },
+    "Thay vì doanh nghiệp tự làm việc với:": {
+      "en": "Instead of the business itself working with:",
+      "zh": "企业本身与其合作:"
+    },
+    "Theo nguyên tắc quy đổi đang sử dụng, có thể lấy mốc tham khảo:": {
+      "en": "According to the existing trade principle, the reference point can be taken:",
+      "zh": "根据现行贸易原则,可以参考:"
+    },
+    "Thiết bị công trình.": {
+      "en": "Construction equipment.",
+      "zh": "建筑设备。"
+    },
+    "Thiết bị nhà máy.": {
+      "en": "The plant equipment.",
+      "zh": "出厂设备."
+    },
+    "Thiết bị điện.": {
+      "en": "Electrical equipment.",
+      "zh": "电气设备。"
+    },
+    "Thông tin như trên giúp Lưu Lê xác định phương tiện và chi phí chính xác hơn rất nhiều so với chỉ báo “3 pallet”.": {
+      "en": "The above information helps Liu Liu to determine the means and costs much more accurately than simply informs him that “3 pallet (2006).",
+      "zh": "以上信息帮助刘少奇确定手段和成本,比简单地告诉他“3个托盘(2006年)”要准确得多。"
+    },
+    "Thông tin này quyết định cách nhận hàng.": {
+      "en": "This information determines how to pick up the package.",
+      "zh": "这些信息决定了如何取回包."
+    },
+    "Thể tích: 1,2 m³.": {
+      "en": "Volume: 1.2 m3.",
+      "zh": "体积:1.2立方米."
+    },
+    "Thời gian khách cần nhận hàng.": {
+      "en": "The time for the customers to receive the cargo.",
+      "zh": "顾客接收货物的时间."
+    },
+    "Thời gian phụ thuộc phương thức vận chuyển.": {
+      "en": "Time depends on transportation.",
+      "zh": "时间取决于交通。"
+    },
+    "Thời gian thực tế còn phụ thuộc:": {
+      "en": "Real time depends:",
+      "zh": "实时取决于:"
+    },
+    "Thời gian tập kết.": {
+      "en": "Time of the rally.",
+      "zh": "集会时."
+    },
+    "Thời gian vận chuyển hàng từ TP.HCM đi Hà Tĩnh bao lâu?": {
+      "en": "How long was the delivery time from TP.HCM to Han Jing?",
+      "zh": "从TP.HCM到韩晶的交货时间有多长?."
+    },
+    "Thời tiết và tình trạng khai thác.": {
+      "en": "Weather and mining status.",
+      "zh": "天气与采矿状况."
+    },
+    "Thực hiện bằng phương án đã thống nhất.": {
+      "en": "Made by a unified plan.",
+      "zh": "由统一计划制造."
+    },
+    "Tra cước vận chuyển": {
+      "en": "Freight Rate Lookup",
+      "zh": "运费查询"
+    },
+    "Tra cứu vận đơn": {
+      "en": "Search for Singles",
+      "zh": "寻找单身者"
+    },
+    "Trang chủ": {
+      "en": "Homepage",
+      "zh": "主页"
+    },
+    "Trung chuyển đầu Bắc Trung Bộ": {
+      "en": "North Central Transition",
+      "zh": "中北部过渡"
+    },
+    "Trung tâm hướng dẫn": {
+      "en": "Guide Center",
+      "zh": "引导中心"
+    },
+    "Trọng lượng": {
+      "en": "Load",
+      "zh": "装入"
+    },
+    "Trọng lượng thực 800 kg cao hơn trọng lượng quy đổi.": {
+      "en": "The weight of the food is 800 kg higher than the weight of the switch.",
+      "zh": "食物重量比开关重量高800公斤."
+    },
+    "Trọng lượng: 800 kg.": {
+      "en": "Load: 800 kg.",
+      "zh": "负载:800公斤."
+    },
+    "Trợ lý AI Vận Tải Lưu Lê": {
+      "en": "AI Media Assistant",
+      "zh": "AI 媒体助理"
+    },
+    "Tuy nhiên, hàng ghép cần được đóng gói tốt.": {
+      "en": "However, the pieces need to be well packed.",
+      "zh": "然而,棋子需要打包好."
+    },
+    "Tuyến Hà Tĩnh được Lưu Lê định hướng mạnh vào nhóm": {
+      "en": "The Han Jing Line is strongly directed by Liu Li into the group",
+      "zh": "汉景线由刘力强执导入团"
+    },
+    "Twitter": {
+      "en": "Twitter",
+      "zh": "微博"
+    },
+    "Twitter Vận Tải Lưu Lê": {
+      "en": "Twitter Media",
+      "zh": "推特媒体"
+    },
+    "TÀI KHOẢN": {
+      "en": "Account",
+      "zh": "账户"
+    },
+    "Tên doanh nghiệp hoặc nhà máy nhận hàng.": {
+      "en": "Business name or factory receiver.",
+      "zh": "企业名称或工厂接收器."
+    },
+    "Tên hàng": {
+      "en": "Cargo Description",
+      "zh": "货物名称"
+    },
+    "Tên hàng, kg, m³/kích thước và địa chỉ hai đầu.": {
+      "en": "Row names, kilograms, m3/tag and two-headed address.",
+      "zh": "行名、公斤、m3/tag和双头地址。"
+    },
+    "Tìm": {
+      "en": "Find",
+      "zh": "查找"
+    },
+    "Tìm kiếm": {
+      "en": "Search",
+      "zh": "搜索"
+    },
+    "Tùy nhu cầu thực tế có thể thực hiện các hồ sơ giao nhận, báo giá, hóa đơn hoặc hợp đồng theo thỏa thuận.": {
+      "en": "Depending on the actual need may carry out the transfer records, notice the price, bills, or contracts under the agreement.",
+      "zh": "根据实际需要,可以进行转让记录,通知价格、账单或协议下的合同。"
+    },
+    "Tư vấn - Tính cước - Ghi nhận đơn 24/7": {
+      "en": "Advisor - IQ - Take the Single 24/7",
+      "zh": "顾问 - 智商 - 24/7采取单人制"
+    },
+    "Tư vấn AI Vận Tải Lưu Lê": {
+      "en": "Consulting AI Media",
+      "zh": "咨询AI媒体"
+    },
+    "Tư vấn phương án trước khi vận chuyển": {
+      "en": "Consulting the decision before shipping",
+      "zh": "在运输前咨询决定"
+    },
+    "Tập kết đầu phía Nam": {
+      "en": "The South Head Collection",
+      "zh": "南头集"
+    },
+    "Tổng thể tích.": {
+      "en": "Total volume.",
+      "zh": "总量."
+    },
+    "Tổng thể tích:": {
+      "en": "Total volume:",
+      "zh": "总数量:"
+    },
+    "Tổng trọng lượng hàng.": {
+      "en": "Total weight.",
+      "zh": "总重."
+    },
+    "Từ đó mới xác định nên vận chuyển bằng xe tải, đường sắt kết hợp xe tải hay phương án khác.": {
+      "en": "It has since determined whether to transport by truck, rails that combine trucks or other options.",
+      "zh": "此后,它决定了是否用卡车、结合卡车的铁路或其他方式运输。"
+    },
+    "VIDEOS": {
+      "en": "LIS",
+      "zh": "利比里亚"
+    },
+    "Vì câu trả lời đó có thể gây hiểu nhầm.": {
+      "en": "Because the answer can be confusing.",
+      "zh": "因为答案会让人困惑"
+    },
+    "Vì sao khách hàng nên chọn Vận Tải Lưu Lê cho tuyến TP.HCM – Hà Tĩnh?": {
+      "en": "Why should the customer choose the Archived Load for the TP.HCM Line – Han Jing?",
+      "zh": "腾讯网 腾讯网 腾讯网 腾讯网 腾讯网 腾讯网 腾讯网"
+    },
+    "Vì sao tuyến vận chuyển TP.HCM đi Hà Tĩnh cần chọn đúng phương án?": {
+      "en": "Why does the TP.HCM Transport Line need to choose the right option?",
+      "zh": "为什么TP.HCM运输线需要选择正确的选项?."
+    },
+    "Vì vậy, trước khi báo giá": {
+      "en": "So before telling the price,",
+      "zh": "所以在告诉价格之前"
+    },
+    "Vì vậy, với dịch vụ tận nơi, khách không nên lấy “4–5 ngày” làm cam kết cứng cho toàn hành trình.": {
+      "en": "Thus, with the end of the service, visitors should not take “4–5 days of hard commitment to the whole journey.",
+      "zh": "因此,随着服务结束,参观者不应花上4至5天的精力全程。"
+    },
+    "Ví dụ 1: máy móc": {
+      "en": "Examples 1: Machine",
+      "zh": "实例1:机器"
+    },
+    "Ví dụ 2: hàng cồng kềnh": {
+      "en": "Examples 2: Row 126/6",
+      "zh": "实例2:第126/6行"
+    },
+    "Ví dụ, một lô máy móc 3 tấn đóng pallet, lấy tại kho thuận tiện ở TP.HCM và giao đến một nhà máy có xe nâng tại Hà Tĩnh sẽ có cách tổ chức rất khác một lô hàng gia dụng 300 kg gồm 30 thùng carton giao vào đường nhỏ.": {
+      "en": "For example, a three-ton series of machinery closes pallet, retrieved at the convenience warehouse in TP.HCM and delivered to a lift-up factory in Hanong will have a very different way of organizing a 300-pound cargo shipment of 30 carton barrels delivered to the small line.",
+      "zh": "例如,一出三吨级的机械系列会关闭托盘,在TP.HCM的便利仓库取回并交付到花荣的起重工厂,会有非常不同的方式组织由30个卡通桶组成的300磅货物发到小线."
+    },
+    "Ví dụ, một pallet máy 1.500 kg nếu nhà máy có xe nâng thì việc giao có thể khá đơn giản.": {
+      "en": "For example, a £,500 kg machine pallet if the factory has a lift car, delivery can be quite simple.",
+      "zh": "例如,如果工厂拥有一款起重车,一个500克的机器托盘可以相当简单."
+    },
+    "Ví dụ:": {
+      "en": "Examples:",
+      "zh": "实例:"
+    },
+    "Ví dụ: 3 kiện.": {
+      "en": "For example: 3 vs.",
+      "zh": "例如:3 vs."
+    },
+    "Ví dụ: kho tại TP.HCM.": {
+      "en": "Examples: Archive at TP.HCM.",
+      "zh": "例子:存档于TP.HCM."
+    },
+    "Ví dụ: máy đóng gói.": {
+      "en": "Examples: Packing machines.",
+      "zh": "例如:包装机。"
+    },
+    "Ví dụ: tổng 1.850 kg.": {
+      "en": "Examples: Total 1.850 kg.",
+      "zh": "例子:共计1.850公斤。"
+    },
+    "Ví dụ: vị trí cụ thể tại Hà Tĩnh/Vũng Áng.": {
+      "en": "Examples: The specific location at Han Jing/Janguage.",
+      "zh": "例子:汉景/江口的具体位置."
+    },
+    "VẬN CHUYỂN HÀNG BẮC NAM": {
+      "en": "THE FINAL BEST",
+      "zh": "最后的最好成绩"
+    },
+    "VẬN CHUYỂN HÀNG HÀ NỘI → CÁC MIỀN": {
+      "en": "Hanoi → Other Regions Freight",
+      "zh": "河内 → 越南各地区货运"
+    },
+    "VẬN CHUYỂN HÀNG HÀ NỘI → TPHCM": {
+      "en": "Hanoi → Ho Chi Minh City Freight",
+      "zh": "河内 → 胡志明市货物运输"
+    },
+    "VẬN CHUYỂN HÀNG HÓA": {
+      "en": "Freight Transport",
+      "zh": "货物运输"
+    },
+    "VẬN CHUYỂN HÀNG LIÊN TỈNH": {
+      "en": "Interprovincial Freight Transport",
+      "zh": "跨省货物运输"
+    },
+    "VẬN CHUYỂN HÀNG LOGISTICS": {
+      "en": "LOGISTICS",
+      "zh": "语言"
+    },
+    "VẬN CHUYỂN HÀNG MIỀN BẮC → NAM": {
+      "en": "Northern → Southern Vietnam Freight",
+      "zh": "越南北部 → 南部货物运输"
+    },
+    "VẬN CHUYỂN HÀNG MIỀN NAM → BẮC": {
+      "en": "Southern → Northern Vietnam Freight",
+      "zh": "越南南部 → 北部货物运输"
+    },
+    "VẬN CHUYỂN HÀNG MIỀN NAM → TRUNG": {
+      "en": "Southern → Central Vietnam Freight",
+      "zh": "越南南部 → 中部货物运输"
+    },
+    "VẬN CHUYỂN HÀNG NỘI ĐỊA": {
+      "en": "THE BEST OF A BITCH",
+      "zh": "一个婊子的最好"
+    },
+    "VẬN CHUYỂN HÀNG TPHCM → HÀ NỘI": {
+      "en": "Ho Chi Minh City → Hanoi Freight",
+      "zh": "胡志明市 → 河内货物运输"
+    },
+    "VẬN CHUYỂN HÀNG TỪ TPHCM → CÁC MIỀN": {
+      "en": "Ho Chi Minh City → Other Regions Freight",
+      "zh": "胡志明市 → 越南各地区货运"
+    },
+    "Vận Tải Lưu Lê cung cấp dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnh": {
+      "en": "Liu Downloads provides freight services from TP.HCM to Han Jing",
+      "zh": "刘下载提供从TP.HCM到韩晶的货运服务."
+    },
+    "Vận Tải Lưu Lê cung cấp dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnh theo hình thức linh hoạt, phù hợp từ hàng lẻ, hàng thương mại đến máy móc, thiết bị, nguyên vật liệu, hàng pallet và những lô hàng số lượng lớn dành cho doanh nghiệp.": {
+      "en": "Liu Downloads provides delivery services from TP.HCM to Hem Jing in flexible form, consistent from single, commercial goods to machinery, equipment, materials, pallet shipments and large shipments for businesses.",
+      "zh": "刘下载提供由TP.HCM到Hem Jing的快递服务,形式灵活,从单一,商业商品到机械,设备,材料,托盘发货和为企业提供大宗发货."
+    },
+    "Vận Tải Lưu Lê cung cấp dịch vụ vận chuyển hàng từ TP.HCM đi Hà Tĩnhtheo hình thức linh hoạt, phù hợp từ hàng lẻ, hàng thương mại đến máy móc, thiết bị, nguyên vật liệu, hàng pallet và những lô hàng số lượng lớn dành cho doanh nghiệp.": {
+      "en": "Liu Downloads provides delivery services from TP.HCM to Hex in flexible form, consistent from single, commercial goods to machinery, equipment, materials, pallet shipments and large shipments for businesses.",
+      "zh": "刘下行以灵活形式提供从TP.HCM到Hex的快递服务,从单一商品到机械,设备,材料,托盘发货和为企业提供大宗发货均一致."
+    },
+    "Vận Tải Lưu Lê có thể nhận các lô:": {
+      "en": "Liu Load may receive sections:",
+      "zh": "刘负载可能会收到段落 :"
+    },
+    "Vận Tải Lưu Lê không khuyến nghị khách chỉ hỏi:": {
+      "en": "Liu Load does not recommend the guest only ask:",
+      "zh": "刘载不推荐来宾只问:"
+    },
+    "Vận Tải Lưu Lê nhận những loại hàng nào từ TP.HCM đi Hà Tĩnh?": {
+      "en": "What kind of shipments from TP.HCM to Han Jing?",
+      "zh": "从TP.HCM到韩晶的货运是什么样的?."
+    },
+    "Vận Tải Lưu Lê nhận vận chuyển hàng từ TP.HCM đi Hà Tĩnh: hàng lẻ, hàng nặng, máy móc, pallet, vật tư. Nhận tận nơi, giao tận nơi. Hotline 0909 81 6625.": {
+      "en": "Liu Transport received freight from TP.HCM to Han Jing: Singles, Heavys, Machines, pallet, Materials. Take it all, deliver it. Hotline 0909 81 6625.",
+      "zh": "刘运收从TP.HCM到韩晶的货运:单发,重发,机器,托盘,材料. 全部带走,送去 热线 0909 81 6625."
+    },
+    "Vận Tải Lưu Lê phân biệt tương đối rõ giữa hàng nặng và hàng nhẹ.": {
+      "en": "Liu Transport distinguishes relatively clearly between the heavy line and the light row.",
+      "zh": "刘运比较明确地区分了重线和轻行."
+    },
+    "Vận Tải Lưu Lê sẽ dựa trên thông tin đó để tư vấn": {
+      "en": "Liu Download will rely on that information to advise",
+      "zh": "刘下下载会依靠这个信息来建议"
+    },
+    "Vận Tải Lưu Lê sẽ xác nhận lại trước khi bố trí xe.": {
+      "en": "Liu Load will confirm before the car is loaded.",
+      "zh": "刘负载会在装车前确认."
+    },
+    "Vận Tải Lưu Lê đã thông báo Bộ Công Thương": {
+      "en": "Liu Load announced the Ministry of Commerce",
+      "zh": "刘负载宣布商务部"
+    },
+    "Vận chuyển hàng Bắc Nam": {
+      "en": "North–South Freight Transport",
+      "zh": "南北货物运输"
+    },
+    "Vận chuyển hàng Hà Nội → Tây Nam Bộ": {
+      "en": "Hanoi → Southwest Vietnam",
+      "zh": "河内 → 越南西南部"
+    },
+    "Vận chuyển hàng Hà Nội → Tây Nguyên": {
+      "en": "Transporte of Hanoi (10) Yuan",
+      "zh": "河内运输(10)"
+    },
+    "Vận chuyển hàng Hà Nội → Đông Nam Bộ": {
+      "en": "Transporting Hanoi (10 Southeast Ministry)",
+      "zh": "运河内(10个东南部)"
+    },
+    "Vận chuyển hàng TP.HCM đi Hà Tĩnh – nhận tận nơi, tư vấn đúng phương án, giao đến đúng địa chỉ theo thỏa thuận.": {
+      "en": "Transporting TP.HCM to Han Jing – Get to the Place, Consulting the Right Plan, Delivering to the Right Address on the Deal.",
+      "zh": "将TP.HCM运至韩晶 –\"去地方\",\"咨询正确的计划\",\"交付到正确的地址\"关于\"协议\"."
+    },
+    "Vận chuyển hàng TP.HCM đi Vũng Áng và khu vực phía Nam Hà Tĩnh": {
+      "en": "Transporting TP.HCM to thengang and South Han Jing area",
+      "zh": "将TP.HCM运送到长江和南汉景区"
+    },
+    "Vận chuyển hàng TPHCM → Miền Bắc": {
+      "en": "Ho Chi Minh City → Northern Vietnam",
+      "zh": "胡志明市 → 越南北部"
+    },
+    "Vận chuyển hàng TPHCM → Miền Trung": {
+      "en": "Ho Chi Minh City → Central Vietnam",
+      "zh": "胡志明市 → 越南中部"
+    },
+    "Vận chuyển hàng TPHCM → Tây Nam Bộ": {
+      "en": "Ho Chi Minh City → Southwest Vietnam",
+      "zh": "胡志明市 → 越南西南部"
+    },
+    "Vận chuyển hàng TPHCM → Tây Nguyên": {
+      "en": "Ho Chi Minh City → Central Highlands",
+      "zh": "胡志明市 → 越南西原地区"
+    },
+    "Vận chuyển hàng từ TP.HCM đi Hà Tĩnh bằng đường sắt như thế nào?": {
+      "en": "How does the shipment from TP.HCM travel to Han Jing by railway?",
+      "zh": "TP.HCM的货运如何由铁路前往韩晶?."
+    },
+    "Vận chuyển hàng từ TP.HCM đi Hà Tĩnh | Vận Tải Lưu Lê": {
+      "en": "Transportation from TP.HCM to Hexic Media",
+      "zh": "从TP.HCM到Hexic媒体的运输"
+    },
+    "Vận chuyển máy móc từ TP.HCM đi Hà Tĩnh cần chuẩn bị gì?": {
+      "en": "What does it take to transport machines from TP.HCM to Han Jing?",
+      "zh": "从TP.HCM运送机器到韩晶需要什么?."
+    },
+    "Vận chuyển đường dài bằng đường sắt": {
+      "en": "Transported Long by Railway",
+      "zh": "铁路长途运输"
+    },
+    "Vận chuyển đường sắt Bắc Nam": {
+      "en": "North–South Rail Freight",
+      "zh": "南北铁路货运"
+    },
+    "Vật tư công trình.": {
+      "en": "Construction supplies.",
+      "zh": "建筑用品。"
+    },
+    "Vật tư cơ khí.": {
+      "en": "Engineering.",
+      "zh": "工程学报."
+    },
+    "VỀ CHÚNG TÔI": {
+      "en": "About Us",
+      "zh": "关于我们"
+    },
+    "Vị trí cổng giao nhận.": {
+      "en": "Portal location.",
+      "zh": "门户定位."
+    },
+    "Với dịch vụ tận nơi, Lưu Lê có thể đứng ra tổ chức các chặng cần thiết theo phương án đã báo trước.": {
+      "en": "With the end of the service, Liu La may take steps to organize the necessary steps as planned.",
+      "zh": "服役结束后,刘拉可以采取措施,按计划组织必要的步骤."
+    },
+    "Với hàng lớn hoặc khách cần chủ động lịch, phương án xe riêng sẽ được xem xét.": {
+      "en": "With large items or guests in need of taking the initiative, the individual car plan will be considered.",
+      "zh": "由于大项或来宾需要主动,将考虑个别汽车计划."
+    },
+    "Với khách doanh nghiệp, Vận Tải Lưu Lê có thể tổ chức dịch vụ theo hướng dài hạn hơn.": {
+      "en": "With business guests, Liu Media can hold services in longer-term directions.",
+      "zh": "与商务来宾,刘传媒可以长期持有服务."
+    },
+    "Với những đơn hàng giao khu vực trung tâm, hàng thương mại, thiết bị cửa hàng, vật tư, nội thất hoặc sản phẩm phân phối có thể được tổ chức theo hình thức lấy tận nơi – giao tận nơi.": {
+      "en": "With central, commercial, store, store equipment, supplies, furniture, or distribution products that may be held in the form of the take – delivered from place.",
+      "zh": "拥有中央、商业、商店、储存设备、用品、家具或分销产品,这些产品可能以收货形式持有 — — 从地交货。"
+    },
+    "WEBSITE": {
+      "en": "Website",
+      "zh": "网站"
+    },
+    "XE TẢI CHỞ HÀNG": {
+      "en": "Truck Transport",
+      "zh": "卡车运输"
+    },
+    "XE TẢI CHỞ HÀNG BÌNH DƯƠNG": {
+      "en": "I'm in the middle of something.",
+      "zh": "I二释中."
+    },
+    "XE TẢI CHỞ HÀNG BẮC NAM": {
+      "en": "I'm in the middle of something.",
+      "zh": "I二释中."
+    },
+    "XE TẢI CHỞ HÀNG TPHCM": {
+      "en": "TPHCM INTERNATION",
+      "zh": "TPHCM 通讯"
+    },
+    "XE TẢI CHỞ HÀNG ĐI TỈNH": {
+      "en": "AWAY INTEREST",
+      "zh": "远离兴趣"
+    },
+    "XE TẢI CHỞ HÀNG ĐỒNG NAI": {
+      "en": "I'm in the middle of something.",
+      "zh": "I二释中."
+    },
+    "XE TẢI NHỎ CHỞ HÀNG": {
+      "en": "I'm not going anywhere.",
+      "zh": "我哪儿也不会去"
+    },
+    "Xe Vận Tải Lưu Lê lấy hàng": {
+      "en": "Liu Truck",
+      "zh": "刘克车"
+    },
+    "Xe giao Hà Tĩnh": {
+      "en": "The Han Jing transport",
+      "zh": "韩晶运输"
+    },
+    "Xe lấy hàng TP.HCM": {
+      "en": "Car grab TP.HCM",
+      "zh": "抢车TP.HCM"
+    },
+    "Xe lấy hàng tại TP.HCM → vận chuyển tuyến dài → trung chuyển đầu Hà Tĩnh → giao đến kho, nhà máy hoặc địa chỉ người nhận.": {
+      "en": "Car got the goods at TP.HCM (10) long-distance transport (10-centress (10), transfering the head of Han Jing (11) to warehouses, factories, or receivers' addresses.",
+      "zh": "汽车在TP.HCM (10)长途运输(10-中心)获得货物,将韩晶(11)的车头转移到仓库,工厂,或接收者的地址."
+    },
+    "Xe lấy tại TP.HCM + cước tuyến chính + xe giao Hà Tĩnh + nâng hạ/bốc xếp nếu có.": {
+      "en": "Car retrieved at TP.HCM + main line line line plus Han Jing traffic + raise/DF if available.",
+      "zh": "取自TP.HCM+干线线路外加韩京交通+起降/DF(如有)."
+    },
+    "Xe lớn vào được hay phải sang xe nhỏ?": {
+      "en": "Is it a big car or a small car?",
+      "zh": "是大车还是小车?"
+    },
+    "Xe máy": {
+      "en": "Motorcycles",
+      "zh": "摩托车"
+    },
+    "Xe tải giao đến địa chỉ khách tại Hà Tĩnh": {
+      "en": "The truck delivered to the guest address at Han Jing",
+      "zh": "卡车送到韩静的客人地址"
+    },
+    "Xe tải lại có lợi thế ở": {
+      "en": "The truck has an advantage at",
+      "zh": "卡车有优势"
+    },
+    "Xe tải lớn có vào được hay không.": {
+      "en": "The big truck can get in or out.",
+      "zh": "大卡车可以进出."
+    },
+    "Xe được bố trí đến kho TP.HCM theo lịch đã hẹn.": {
+      "en": "The car was arranged to the TP.HCM warehouse on schedule.",
+      "zh": "该车被按期安排到TP.HCM仓库."
+    },
+    "Xem thông tin": {
+      "en": "View Information",
+      "zh": "查看信息"
+    },
+    "Xác định:": {
+      "en": "Unknown:",
+      "zh": "未知数 :"
+    },
+    "YouTube Vận Tải Lưu Lê": {
+      "en": "Archived YouTube",
+      "zh": "存档 YouTube"
+    },
+    "Yêu cầu nâng hạ nếu có": {
+      "en": "Ask for an upgrade if any",
+      "zh": "要求升级( 如果有的话)"
+    },
+    "chân pallet;": {
+      "en": "pallet legs;",
+      "zh": "托盘腿;"
+    },
+    "các dịch vụ phát sinh nếu có.": {
+      "en": "services arise if any.",
+      "zh": "如果有,则提供各种服务。"
+    },
+    "cách tính cước;": {
+      "en": "Billive;",
+      "zh": "比尔;"
+    },
+    "có thời gian vận chuyển đường sắt tham khảo khoảng": {
+      "en": "There's a time for railway transport reference around",
+      "zh": "铁路运输有时间"
+    },
+    "cả kg lẫn kích thước": {
+      "en": "both kg and size",
+      "zh": "公斤和大小"
+    },
+    "ghép hàng": {
+      "en": "row",
+      "zh": "线条"
+    },
+    "giá tốt nhất không phải là con số VNĐ/kg thấp nhất": {
+      "en": "The best price isn't the lowest number.",
+      "zh": "最好的价钱不是最低的"
+    },
+    "hay phải xử lý thủ công?": {
+      "en": "Or have to deal with the manual?",
+      "zh": "还是必须处理手册?"
+    },
+    "hàng doanh nghiệp, hàng sản xuất và hàng có trọng lượng tương đối lớn": {
+      "en": "Business, production, and goods have relative weight",
+      "zh": "商业、生产和货物具有相对重量"
+    },
+    "hàng ghép;": {
+      "en": "piece of paper;",
+      "zh": "纸片;"
+    },
+    "hình thức vận chuyển.": {
+      "en": "Transportation form.",
+      "zh": "运输表格。"
+    },
+    "kg;": {
+      "en": "kg;",
+      "zh": "(单位:千美元)"
+    },
+    "không chỉ báo số kilogram": {
+      "en": "Not just the number.",
+      "zh": "不只是号码"
+    },
+    "loại hàng;": {
+      "en": "Kind of;",
+      "zh": "类型;"
+    },
+    "loại xe.": {
+      "en": "Kind of.",
+      "zh": "有点"
+    },
+    "luyện kim, năng lượng, chế biến – chế tạo, công nghiệp hỗ trợ, logistics và dịch vụ cảng biển": {
+      "en": "alchemy, energy, processing – manufacturing, support industry, logistics and seaport services",
+      "zh": "炼金、能源、加工-制造业、支助工业、物流和海港服务"
+    },
+    "là phương án đáng cân nhắc.": {
+      "en": "is a worth considering.",
+      "zh": "值得考虑"
+    },
+    "m³": {
+      "en": "m3",
+      "zh": "立方米"
+    },
+    "m³;": {
+      "en": "m3;",
+      "zh": "平方厘米;"
+    },
+    "mã đơn;": {
+      "en": "monocode;",
+      "zh": "单码;"
+    },
+    "móc cẩu;": {
+      "en": "cranes;",
+      "zh": "起重机;"
+    },
+    "một vài kiện;": {
+      "en": "a few lawsuits;",
+      "zh": "几起诉讼;"
+    },
+    "nhưng chưa biết nên đi xe tải hay đường sắt, giá cước tính theo kg hay m³ và đơn vị nào có thể nhận hàng tại kho rồi giao tận địa chỉ người nhận?": {
+      "en": "But we don't know whether to ride a truck or a railroad, a pound-by-pound rate, or a m3 and what unit can pick up the supplies at the warehouse and deliver the receiver's address?",
+      "zh": "但我们不知道是乘卡车还是乘铁路,一磅一磅的费率,还是一m3,哪个单位可以把仓库的物资运去,送去接收者的地址?"
+    },
+    "phương tiện riêng;": {
+      "en": "personal means;",
+      "zh": "个人手段;"
+    },
+    "phương án phù hợp nhất với cả hành trình": {
+      "en": "The solution best suited the journey.",
+      "zh": "解决方案最适合旅行"
+    },
+    "sẽ chính xác hơn rất nhiều.": {
+      "en": "It's gonna be a lot more accurate.",
+      "zh": "更准确一点"
+    },
+    "số PO nếu cần.": {
+      "en": "The PO number if necessary.",
+      "zh": "必要时,PO号码。"
+    },
+    "số lượng;": {
+      "en": "number;",
+      "zh": "编号;"
+    },
+    "số điện thoại;": {
+      "en": "phone number;",
+      "zh": "电话号码;"
+    },
+    "theo hình thức linh hoạt, phù hợp từ hàng lẻ, hàng thương mại đến máy móc, thiết bị, nguyên vật liệu, hàng pallet và những lô hàng số lượng lớn dành cho doanh nghiệp.": {
+      "en": "In flexible form, fittings from single row, commercial goods to machinery, equipment, materials, pallet goods and large shipments for business.",
+      "zh": "采用灵活形式,从一行装配,从商业货物到机械,设备,材料,托盘货物和为经营目的的大宗发货."
+    },
+    "toàn bộ hành trình từ TP.HCM đến địa chỉ thực tế tại Hà Tĩnh": {
+      "en": "The whole journey from TP.HCM to the actual address at Han Jing",
+      "zh": "从TP.HCM到韩晶实际地址的整个旅程"
+    },
+    "tuyến;": {
+      "en": "Line;",
+      "zh": "线;"
+    },
+    "tên hàng, trọng lượng, kích thước, địa chỉ lấy và địa chỉ giao": {
+      "en": "row name, weight, size, and address",
+      "zh": "行名、重量、大小和地址"
+    },
+    "tên người nhận;": {
+      "en": "recipient name;",
+      "zh": "收件人名称;"
+    },
+    "tính linh hoạt và khả năng giao thẳng": {
+      "en": "Sensitiveness and Contradictability",
+      "zh": "敏感性和可比性"
+    },
+    "tùy đơn hàng.": {
+      "en": "The order.",
+      "zh": "令发."
+    },
+    "tải trọng;": {
+      "en": "load;",
+      "zh": "装入;"
+    },
+    "vantailuule.vn": {
+      "en": "vantailule.vn",
+      "zh": "vantailule.vn (英语)."
+    },
+    "và phương án giao nhận phù hợp.": {
+      "en": "And a suitable delivery plan.",
+      "zh": "和适当的交货计划。"
+    },
+    "vài bao;": {
+      "en": "Some sacks;",
+      "zh": "一些麻袋;"
+    },
+    "vài thùng;": {
+      "en": "several barrels;",
+      "zh": "几桶;"
+    },
+    "vài trăm kilogram hàng.": {
+      "en": "Hundreds of them.",
+      "zh": "数以百计."
+    },
+    "vận chuyển hàng từ TP.HCM đi Hà Tĩnh": {
+      "en": "Transportation from TP.HCM to Han Jing",
+      "zh": "从TP.HCM到韩晶的交通"
+    },
+    "vận chuyển máy móc từ TP.HCM đi Hà Tĩnh": {
+      "en": "transport machines from TP.HCM to Han Jing",
+      "zh": "从TP.HCM到韩晶的运输机"
+    },
+    "vận chuyển từ TP.HCM đi Hà Tĩnh": {
+      "en": "Transported from TP.HCM to Han Jing",
+      "zh": "从TP.HCM运往韩晶"
+    },
+    "vị trí đưa càng nâng;": {
+      "en": "The lift position;",
+      "zh": "电梯位置;"
+    },
+    "xe giao Hà Tĩnh;": {
+      "en": "Han Jing transport;",
+      "zh": "汉景运;"
+    },
+    "xe giao;": {
+      "en": "delivery car;",
+      "zh": "运载工具;"
+    },
+    "xe lấy tại TP.HCM;": {
+      "en": "car retrieved at TP.HCM;",
+      "zh": "在TP.HCM检索的汽车;"
+    },
+    "xe lấy;": {
+      "en": "And the cart, and the cart;",
+      "zh": "和车,和车;"
+    },
+    "xe tải;": {
+      "en": "truck;",
+      "zh": "卡车;"
+    },
+    "Đi tuyến dài.": {
+      "en": "Longway.",
+      "zh": "长道."
+    },
+    "Điều khoản công ty": {
+      "en": "Company Terms",
+      "zh": "公司条款"
+    },
+    "Điều kiện xe vào điểm giao.": {
+      "en": "Car conditions enter the intersection.",
+      "zh": "车厢条件进入路口."
+    },
+    "Điều kiện xe vào điểm lấy.": {
+      "en": "Car conditions enter the destination.",
+      "zh": "车辆条件进入目的地."
+    },
+    "Điều này giúp tính tải và phương tiện nhanh hơn.": {
+      "en": "This helps quantitative and vehicle faster.",
+      "zh": "这有助于数量和车辆更快。"
+    },
+    "Điểm khác biệt của Lưu Lê là không chỉ tính một chặng vận chuyển từ Nam ra Bắc Trung Bộ. Tùy đơn hàng, chúng tôi có thể tổ chức toàn bộ hành trình:": {
+      "en": "Liu Liu's difference is that not only does he charge a passage from the South to the North Central.",
+      "zh": "刘刘的区别在于,他不仅收取一条从南到中北的通道."
+    },
+    "Điểm lấy hoặc giao không thuận tiện cho trung chuyển đường sắt.": {
+      "en": "The pick-up or delivery point is not convenient for the rail transfer.",
+      "zh": "接发站或接发站对铁路转移不方便."
+    },
+    "Điểm nâng.": {
+      "en": "The lift point.",
+      "zh": "升起点."
+    },
+    "Đây cũng là cách giúp khách tránh trường hợp nhìn thấy một đơn giá tuyến chính rất thấp nhưng sau đó phát sinh thêm nhiều khoản xe lấy, xe giao và nâng hạ.": {
+      "en": "This is also a way to help guests avoid seeing a very low main-line single but then develop more carloads, delivery cars and lifts.",
+      "zh": "这也是帮助来宾避免看到非常低的干线单人,但随后会开发出更多的车载,快递车和升降机."
+    },
+    "Đây là hàng nặng.": {
+      "en": "This is heavy.",
+      "zh": "这太重了"
+    },
+    "Đây là lựa chọn dành cho khách có:": {
+      "en": "Here's the choice for the guests:",
+      "zh": "下面是宾客的选择:"
+    },
+    "Đây là một trong những nhóm hàng phù hợp với tuyến TP.HCM – Hà Tĩnh.": {
+      "en": "This is one of the row groups that fit the TP.HCM Line – Han Jing.",
+      "zh": "这是与TP.HCM线路相适应的行组之一 – 韩晶."
+    },
+    "Đây là phần làm cho tuyến Hà Tĩnh khác khá rõ so với nhiều tuyến Bắc Trung Bộ khác.": {
+      "en": "This is the part that makes the Han Jing's route quite clear compared to many other North Central routes.",
+      "zh": "与中北多条路线相比,这是使汉景帝的路线相当清晰的部分."
+    },
+    "Đây là điểm đặc biệt hữu ích với doanh nghiệp không có bộ phận logistics riêng.": {
+      "en": "This is a particularly useful feature for businesses without their own logistics.",
+      "zh": "这对于没有自身物流的企业来说是一个特别有用的特点."
+    },
+    "Đó là lý do Lưu Lê luôn hỏi địa chỉ trước khi chốt giá.": {
+      "en": "That's why Liu Li always asked for an address before the price.",
+      "zh": "因此,刘力在出价前总是要地址."
+    },
+    "Đó là lý do khách nên gửi": {
+      "en": "That's why guests should send",
+      "zh": "所以客人才应该派来"
+    },
+    "Đóng": {
+      "en": "Close",
+      "zh": "关闭"
+    },
+    "Đơn mới": {
+      "en": "New Single",
+      "zh": "新单人"
+    },
+    "Đầu Hà Tĩnh có xe nâng không?": {
+      "en": "Does Han Jing have a lift?",
+      "zh": "韩静有搭便车吗?"
+    },
+    "Đặc biệt phù hợp để so sánh với đường bộ khi hàng:": {
+      "en": "Especially appropriate to compare to the road when the row:",
+      "zh": "特别适合比较行走时的道路:"
+    },
+    "Đặc biệt quan trọng với hàng nhẹ.": {
+      "en": "It's especially important to the light stuff.",
+      "zh": "这对光线物品来说尤为重要."
+    },
+    "Đặc biệt với khách doanh nghiệp gửi hàng định kỳ, việc thống nhất quy cách pallet và lịch xuất hàng giúp quá trình vận chuyển thuận lợi hơn nhiều.": {
+      "en": "Especially for business customers who send the regular delivery, the unifying of the way pallet and the publication schedules make the transport process much more favorable.",
+      "zh": "特别是对于定期送货的商业客户,统一托盘方式和出版时间表使运输过程更加有利。"
+    },
+    "Địa chỉ giao tại Hà Tĩnh": {
+      "en": "Address at Han Jing",
+      "zh": "韩静的地址"
+    },
+    "Địa chỉ giao tại Hà Tĩnh.": {
+      "en": "The address is in Han Jing.",
+      "zh": "地址在韩静."
+    },
+    "Địa chỉ lấy tại TP.HCM": {
+      "en": "Chile",
+      "zh": "邮件地址"
+    },
+    "Đối với hàng giao về khu vực này, khách nên báo rõ ngay từ đầu:": {
+      "en": "For delivery of the area, guests should be informed from the beginning:",
+      "zh": "送货时,应自起告知客人:"
+    },
+    "Đối với hàng nặng, hàng pallet, máy móc hoặc những lô hàng có khối lượng lớn,": {
+      "en": "For heavy goods, pallet row, machinery or shipments of mass,",
+      "zh": "对于重型货物、货盘、机械或批量运输,"
+    },
+    "Đối với lô hàng vài tấn, chênh lệch chi phí giữa các phương án có thể đáng kể, nên khách nên cung cấp đủ thông tin để được tính cả hai phương án trước khi quyết định.": {
+      "en": "For shipments of several tonnes, the cost difference between options may be significant, so guests should be able to provide enough information to be counted both before deciding.",
+      "zh": "对于数吨的装运,备选方案之间的成本差异可能很大,因此,客人应能够提供足够的信息,以便在作出决定之前进行计算。"
+    },
+    "Đối với lô nhỏ, Lưu Lê có thể tính phương án": {
+      "en": "For small shipments, Liu Li can calculate the plan",
+      "zh": "对于小货,刘力可以算出计划"
+    },
+    "Đối với máy móc, khách nên gửi thêm hình ảnh thực tế.": {
+      "en": "For machines, guests should send more realistic images.",
+      "zh": "对于机器来说,客人应该寄出更现实的图像."
+    },
+    "Đối với nhóm này, giá vận chuyển thường phải quan tâm đến": {
+      "en": "For this group, transportation prices are often of interest.",
+      "zh": "对于这一组人来说,运输价格往往令人感兴趣。"
+    },
+    "Đối với tuyến đường sắt, Vận Tải Lưu Lê hiện công bố chặng": {
+      "en": "For the railway, Liu Downloads are now announced",
+      "zh": "对于铁路,刘下行现在公布"
+    },
+    "Đồ gia đình": {
+      "en": "Household Goods",
+      "zh": "家居物品"
+    },
+    "đi xe tải hay kết hợp đường sắt, ghép hàng hay đi riêng": {
+      "en": "Take the truck or combine the railroad, line up or go separately",
+      "zh": "拿起卡车或合并铁路,排好队或分开走"
+    },
+    "đơn vị tuyến chính;": {
+      "en": "Main-line unit;",
+      "zh": "主线单元;"
+    },
+    "đường sắt kết hợp xe tải": {
+      "en": "Railroads Associate Trucks",
+      "zh": "协理卡车"
+    },
+    "đường sắt;": {
+      "en": "Railroad;",
+      "zh": "铁路;"
+    },
+    "để bộ phận điều phối xác định chính xác điểm giao.": {
+      "en": "Let's get the coordinator to determine the exact intersection.",
+      "zh": "让我们让协调员确定确切的交叉点."
+    },
+    "địa chỉ hiện hành hoặc gửi định vị": {
+      "en": "Cannot initialise Evolution's mail component.",
+      "zh": "备忘列表"
+    },
+    "địa chỉ;": {
+      "en": "Address;",
+      "zh": "地址;"
+    },
+    "đừng vội chọn phương án chỉ vì thấy một mức giá/kg thấp": {
+      "en": "Don't rush to the option just because you see a price/kg low",
+      "zh": "不要因为看到价格/千克低就急着选择"
+    },
+    "Ưu điểm là không phải thuê nguyên một xe.": {
+      "en": "The advantage is not to rent a single car.",
+      "zh": "优点是不租一辆车."
+    },
+    "“Hà Tĩnh bao nhiêu tiền/kg?”": {
+      "en": "“ How much money per kilogram? ”",
+      "zh": "“每公斤多少钱?”"
+    },
+    "► 1 pallet có gửi được không?": {
+      "en": "Can you send a pallet?",
+      "zh": "你能寄个托盘吗?"
+    },
+    "► Chuẩn bị xe nâng sẵn nếu doanh nghiệp có thiết bị": {
+      "en": "IRI prepare the lift if the business has equipment",
+      "zh": "如果企业有设备,IRI准备起重机"
+    },
+    "► Chuẩn hóa pallet": {
+      "en": "Regular pallet",
+      "zh": "普通托盘"
+    },
+    "► Có bắt buộc phải đưa hàng ra ga không?": {
+      "en": "Is it imperative that the shipment be delivered to the station?",
+      "zh": "这批货物必须送到车站吗?"
+    },
+    "► Có giao tận nơi ở Hà Tĩnh không?": {
+      "en": "Did the U.S. commit to Han Jing?",
+      "zh": "美国承诺过韩晶吗?."
+    },
+    "► Có nhận giao hàng vào Vũng Áng không?": {
+      "en": "Did you take the delivery to the Ningang?",
+      "zh": "你送货去宁冈了吗?"
+    },
+    "► Có nhận hàng định kỳ cho doanh nghiệp không?": {
+      "en": "Is there a timetable for business?",
+      "zh": "是否有业务时间表?"
+    },
+    "► Gửi lịch dự kiến trước": {
+      "en": "Synchronising folder",
+      "zh": "创建新文件夹"
+    },
+    "► Hàng nhẹ tính như thế nào?": {
+      "en": "How does the light stuff count?",
+      "zh": "光线值多少?"
+    },
+    "► Lịch vận chuyển": {
+      "en": "Organisation",
+      "zh": "组织"
+    },
+    "► Máy 2 tấn có nhận không?": {
+      "en": "Do you copy?",
+      "zh": "收到吗?"
+    },
+    "► Vận Tải Lưu Lê có đến tận kho TP.HCM lấy hàng không?": {
+      "en": "Does Liu Download reach the TP.HCM depot?",
+      "zh": "刘下下载到TP.HCM仓库了吗?."
+    },
+    "► Vật tư và nguyên liệu sản xuất": {
+      "en": "← Materials and Products",
+      "zh": "材料和产品"
+    },
+    "► Đi đường sắt có rẻ hơn xe tải không?": {
+      "en": "Is the railroad cheaper than the truck?",
+      "zh": "铁路比卡车便宜吗?"
+    },
+    "► Đo kích thước trước khi hỏi giá": {
+      "en": "TERRATION size before asking price",
+      "zh": "索价前的面积"
+    },
+    "► Đừng gửi nhiều chuyến nhỏ nếu không cần thiết": {
+      "en": "Don't send many small trips if you don't have to",
+      "zh": "没必要的话,不要送很多小旅行"
+    },
+    "✓ Chốt đơn theo báo giá": {
+      "en": "The form according to the price notice",
+      "zh": "根据价格通知提交的表格"
+    }
+  },
+  "version": 3
+}
