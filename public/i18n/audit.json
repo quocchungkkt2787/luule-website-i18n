@@ -1,11 +1,19 @@
 {
   "freshness_routes_total": 944,
   "freshness_verified_routes": 944,
-  "missing_unique_texts": 46,
-  "pages_pending": 2,
+  "missing_unique_texts": 48,
+  "pages_pending": 4,
   "pages_published": 944,
   "pages_seen": 944,
   "pending_pages": [
+    {
+      "missing_count": 1,
+      "route": "/blogs/van-chuyen-sai-gon-ha-noi"
+    },
+    {
+      "missing_count": 1,
+      "route": "/blogs/van-chuyen-ha-noi-sai-gon"
+    },
     {
       "missing_count": 23,
       "route": "/blogs/van-chuyen-sai-gon-ha-noi/gia-ship-hang-tu-tphcm-ra-ha-noi"
