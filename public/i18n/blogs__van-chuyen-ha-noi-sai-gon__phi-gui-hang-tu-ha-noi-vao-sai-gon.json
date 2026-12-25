@@ -1,6 +1,6 @@
 {
-  "complete": true,
-  "missing_count": 0,
+  "complete": false,
+  "missing_count": 23,
   "preview_sources": [
     "Cước vận chuyển Hà Nội đi Sài Gòn không áp dụng một mức cố định cho mọi đơn hàng. Vui lòng nhập tuyến đường, thông tin hàng và phương thức giao nhận tại Tra cứu giá cước vận chuyển trực tuyến để tham khảo cước dự kiến. Giá cuối cùng được xác nhận theo điều kiện giao nhận thực tế.",
     "Cước vận chuyển Hà Nội đi Sài Gòn không áp dụng một mức cố định cho mọi đơn hàng. Vui lòng nhập tuyến đường, thông tin hàng và phương thức giao nhận tạiTra cứu giá cước vận chuyển trực tuyếnđể tham khảo cước dự kiến. Giá cuối cùng được xác nhận theo điều kiện giao nhận thực tế.",
@@ -11,7 +11,10 @@
     "Hiện nay, trên thị thường vận chuyển hiện nay có nhiều phương thức gửi hàng từ Hà Nội vào Sài Gòn. Tuy nhiên, điều mà khách hàng quan tâm nhất không phải là hình thức vận chuyển mà đó chính là giá cước phí gửi hàng từ Hà Nội vào Sài Gòn hết bao nhiêu tiền? Chi phí bao gồm những gì? Có phát sinh gì không? v.v...",
     "Hiện nay, trên thị thường vận chuyển hiện nay có nhiều phương thức gửi hàng từ Hà Nội vào Sài Gòn. Tuy nhiên, điều mà khách hàng quan tâm nhất không phải là hình thức vận chuyển mà đó chính là giá cướcphí gửi hàng từ Hà Nội vào Sài Gònhết bao nhiêu tiền? Chi phí bao gồm những gì? Có phát sinh gì không? v.v...",
     "Phí gửi hàng từ Hà Nội vào Sài Gòn bao nhiêu sẽ tùy thuộc vào loại hàng hóa và địa điểm giao nhận 2 đầu. Cước phí vận chuyển Hà Nội Sài Gòn bằng tàu hỏa giá rẻ chỉ từ 1.000đ/kg (hàng nặng) hoặc 330.000đ/m3 (hàng nhẹ) là quý khách đã có thể gửi hàng từ Hà Nội đi vào Sài Gòn.",
-    "Tham khảo cước gửi hàng Hà Nội vào Sài Gòn: tính theo khối lượng, thể tích và địa điểm giao nhận. Tra cứu cước trực tuyến hoặc gọi 0909 81 6625."
+    "Phí gửi hàng từ Hà Nội vào Sài Gòn khác nhau tùy điểm nhận hàng tại Hà Nội, điểm giao tại TP.HCM và quy cách của lô hàng. Với dịch vụ đường sắt kết hợp xe tải trung chuyển, khách hàng có thể chọn tự giao nhận tại ga hoặc yêu cầu lấy và giao theo địa chỉ.",
+    "Tham khảo cước gửi hàng Hà Nội vào Sài Gòn: tính theo khối lượng, thể tích và địa điểm giao nhận. Tra cứu cước trực tuyến hoặc gọi 0909 81 6625.",
+    "Tra cứu cước gửi hàng Hà Nội – Sài Gòn bằng cách nhập chiều gửi, khối lượng, thể tích và hình thức giao nhận. Kết quả là cước dự kiến theo thông tin nhập, cần được Lưu Lê xác nhận trước khi vận chuyển.",
+    "Tra cứu cước gửi hàng Hà Nội – Sài Gònbằng cách nhập chiều gửi, khối lượng, thể tích và hình thức giao nhận. Kết quả là cước dự kiến theo thông tin nhập, cần được Lưu Lê xác nhận trước khi vận chuyển."
   ],
   "route": "/blogs/van-chuyen-ha-noi-sai-gon/phi-gui-hang-tu-ha-noi-vao-sai-gon",
   "texts": {
