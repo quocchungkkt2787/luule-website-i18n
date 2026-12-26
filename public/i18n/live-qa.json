@@ -1,13 +1,15 @@
 {
   "version": 1,
   "type": "anonymous-live-translation-check",
-  "tested_at": "2026-12-25T21:41:20.577544+00:00",
+  "tested_at": "2026-12-26T06:45:20.826200+00:00",
   "public_routes_total": 946,
-  "public_routes_verified": 946,
-  "public_routes_pending": 0,
-  "public_routes_failed": 0,
-  "failed_examples": [],
-  "full_live_coverage_verified": true,
+  "public_routes_verified": 945,
+  "public_routes_pending": 1,
+  "public_routes_failed": 1,
+  "failed_examples": [
+    "/search"
+  ],
+  "full_live_coverage_verified": false,
   "note": "Anonymous public pages only; excludes private data, image lettering and external apps.",
   "routes": {
     "/blogs/bang-gia-cuoc-chuyen-nha-tron-goi": {
@@ -17664,7 +17666,7 @@
     "/": {
       "fingerprint": "897b13d5d5dc4953",
       "status": "pass",
-      "checked_at": "2026-12-25T21:41:07.292019+00:00",
+      "checked_at": "2026-12-26T06:45:06.270358+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17702,7 +17704,7 @@
     "/pages/customer": {
       "fingerprint": "43d65c22dd4494d8",
       "status": "pass",
-      "checked_at": "2026-12-25T21:41:20.532813+00:00",
+      "checked_at": "2026-12-26T06:45:20.797529+00:00",
       "languages": {
         "en": {
           "ok": true,
@@ -17967,13 +17969,19 @@
     },
     "/search": {
       "fingerprint": "dbd4690ebc58f93e",
-      "status": "pass",
-      "checked_at": "2026-12-25T21:41:14.472599+00:00",
+      "status": "fail",
+      "checked_at": "2026-12-26T06:45:14.899563+00:00",
       "languages": {
         "en": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
+          "ok": false,
+          "reason": "Visible Vietnamese public text",
+          "examples": [
+            "Bạn có biết rằng vận chuyển đường sắt là một trong những hình thức vận chuyển hiệu quả và tiết kiệm nhất hiện ",
+            "Chính vì lẽ đó, Công ty Lưu Lê đã triển khai và cung cấp",
+            "Chính vì lẽ đó, Công ty Lưu Lê đã triển khai và cung cấp dịch vụ vận tải đường sắt Bắc Nam nhằm phục vụ nhu cầ",
+            "có nhiều ưu điểm vượt trội như: giá cước ổn định, ít bị ảnh hưởng bởi thời tiết, đảm bảo hàng hóa an toàn...",
+            "là một trong những hình thức vận chuyển hiệu quả và tiết kiệm nhất hiện nay? So với các hình thức vận chuyển k"
+          ],
           "title": "Kết quả tìm kiếm \"vận tải đường sắt\" - Vận Tải Lưu Lê"
         },
         "zh": {
