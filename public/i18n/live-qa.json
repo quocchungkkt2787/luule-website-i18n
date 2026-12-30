@@ -1,13 +1,17 @@
 {
   "version": 1,
   "type": "anonymous-live-translation-check",
-  "tested_at": "2026-12-29T22:30:28.908057+00:00",
+  "tested_at": "2026-12-30T07:26:34.319104+00:00",
   "public_routes_total": 946,
-  "public_routes_verified": 946,
-  "public_routes_pending": 0,
-  "public_routes_failed": 0,
-  "failed_examples": [],
-  "full_live_coverage_verified": true,
+  "public_routes_verified": 943,
+  "public_routes_pending": 3,
+  "public_routes_failed": 3,
+  "failed_examples": [
+    "/",
+    "/pages/customer",
+    "/search"
+  ],
+  "full_live_coverage_verified": false,
   "note": "Anonymous public pages only; excludes private data, image lettering and external apps.",
   "routes": {
     "/blogs/bang-gia-cuoc-chuyen-nha-tron-goi": {
@@ -17663,20 +17667,18 @@
     },
     "/": {
       "fingerprint": "897b13d5d5dc4953",
-      "status": "pass",
-      "checked_at": "2026-12-29T22:30:17.663015+00:00",
+      "status": "fail",
+      "checked_at": "2026-12-30T07:24:26.809248+00:00",
       "languages": {
         "en": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "Luu Le Transport – North–South Freight Transport in Vietnam"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         },
         "zh": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "Luu Le 运输 – 越南南北货物运输"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         }
       }
     },
@@ -17701,20 +17703,18 @@
     },
     "/pages/customer": {
       "fingerprint": "43d65c22dd4494d8",
-      "status": "pass",
-      "checked_at": "2026-12-29T22:30:28.874253+00:00",
+      "status": "fail",
+      "checked_at": "2026-12-30T07:26:34.284716+00:00",
       "languages": {
         "en": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "Customer Portal | Luu Le Transport"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         },
         "zh": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "客户中心 | LUU LE 运输"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         }
       }
     },
@@ -17967,20 +17967,18 @@
     },
     "/search": {
       "fingerprint": "dbd4690ebc58f93e",
-      "status": "pass",
-      "checked_at": "2026-12-29T22:30:23.763762+00:00",
+      "status": "fail",
+      "checked_at": "2026-12-30T07:25:30.778471+00:00",
       "languages": {
         "en": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "Kết quả tìm kiếm \"vận tải đường sắt\" - Vận Tải Lưu Lê"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         },
         "zh": {
-          "ok": true,
-          "reason": "pass",
-          "examples": [],
-          "title": "Kết quả tìm kiếm \"vận tải đường sắt\" - Vận Tải Lưu Lê"
+          "ok": false,
+          "reason": "Language not activated",
+          "active": null
         }
       }
     }
